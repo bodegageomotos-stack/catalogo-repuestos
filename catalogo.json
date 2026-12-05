@@ -396,7 +396,7 @@
       {
         "codigo": "REP1064",
         "descripcion": "BANDAS HONDA C90 DJK",
-        "marca": "Otros",
+        "marca": "Honda",
         "precio": "$ 6.800,00",
         "imagen": "https://lh3.googleusercontent.com/d/19bwh8QFOb-u-ykO-jQ6cg50PvO0Kp0Gj=w300"
       },
@@ -4025,13 +4025,6 @@
         "marca": "Otros",
         "precio": "$ 11.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1PsYyxwZGuJtnJS79Mm29d4q2GVk11noP=w300"
-      },
-      {
-        "codigo": "Rep293",
-        "descripcion": "JGO ESPEJOS AKT NKD KCC",
-        "marca": "Kcc",
-        "precio": "$ 7.000,00",
-        "imagen": "https://lh3.googleusercontent.com/d/1xpWf7NPwsb83TRfGCVzwcxPu873arrQ2=w300"
       },
       {
         "codigo": "PTR231",
@@ -12873,7 +12866,10 @@
         "precio": "$91.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1WpAPMkMkPRCJtK3Ar0eJvnrZ9nFjOlQW=w300"
       }
-    ]
+    ],
+    "YAMAHA": [],
+    "TVS": [],
+    "HONDA": []
   },
   "banners": [
     "https://lh3.googleusercontent.com/d/1I1cqfg7Ci65M9JaNcanjkc5cSxV37kDZ=w800",
