@@ -262,6 +262,34 @@
 
         .hidden { display: none !important; }
         .text-center { text-align: center; }
+        .card-tag-box {
+    position: absolute;
+    bottom: 6px;
+    left: 6px;
+    right: 6px;
+    background: rgba(15, 23, 42, 0.92);
+    border: 1px solid #ef4444;
+    color: #ffffff;
+    font-size: 9px;
+    font-weight: 700;
+    text-align: center;
+    padding: 3px 6px;
+    border-radius: 5px;
+    z-index: 4;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+    pointer-events: none;
+}
+
+@media (min-width: 768px) {
+    .card-tag-box {
+        font-size: 10px;
+        padding: 4px 8px;
+    }
+}
+        
     </style>
 </head>
 <body>
@@ -426,7 +454,7 @@
             renderizarProductos(filtrados);
         }
 
-        function renderizarProductos(productos) {
+       function renderizarProductos(productos) {
             const grid = document.getElementById('grid-productos');
             const noResults = document.getElementById('no-results');
             document.getElementById('contador-productos').innerText = `${productos.length} productos en ${hojaSeleccionada}`;
@@ -446,11 +474,15 @@
                         <span>Sin Imagen</span>
                     </div>`;
 
+                const tagHtml = p.etiqueta
+                    ? `<div class="card-tag-box" title="${p.etiqueta}">${p.etiqueta}</div>`
+                    : "";
+
                 html += `
                     <div class="card" onclick="abrirModal(${index})">
                         <div>
                             <div class="card-header"><span>${p.codigo}</span><span class="card-badge">${p.marca}</span></div>
-                            <div class="card-img-container">${imgHtml}</div>
+                            <div class="card-img-container">${imgHtml}${tagHtml}</div>
                             <div class="card-body"><p class="card-desc" title="${p.descripcion}">${p.descripcion}</p></div>
                         </div>
                         <div class="card-footer"><span class="price-label">Precio</span><span class="price-value">${p.precio}</span></div>
