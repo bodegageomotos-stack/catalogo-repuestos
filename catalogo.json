@@ -714,6 +714,14 @@
         "etiqueta": "ACERO 1045 NEGRO"
       },
       {
+        "codigo": "Rep227",
+        "descripcion": "ABRE BANDAS TRASERO BOXER CT 100 KCC",
+        "marca": "Kcc",
+        "precio": "$2,300.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1T8UE6fHj9R8UXSGd_Zb6dnyb_MEme1uo=w300",
+        "etiqueta": ""
+      },
+      {
         "codigo": "PTR1135-G",
         "descripcion": "ALETAS FAROLA AKT NKD 125 NORTH PANTHR",
         "marca": "North Panthr",
@@ -855,6 +863,14 @@
         "marca": "North Panthr",
         "precio": "$110,000.00",
         "imagen": "https://lh3.googleusercontent.com/d/1SztZCJNb609T5SqPPdK7EKKj0xDzqguH=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1108-G",
+        "descripcion": "ARANDELA PIÑON SALIDA AKT NKD 125 (PAQ X 10 UND) NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$5,000.00",
+        "imagen": "https://lh3.googleusercontent.com/d/15SGaFLr5FnYMytajNYJznAdRrAwnIFRV=w300",
         "etiqueta": ""
       },
       {
@@ -1194,6 +1210,22 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR1403-G",
+        "descripcion": "BARRAS CB 110 DELANTERAS (FRENO DISCO) NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$195,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1400-G",
+        "descripcion": "BARRAS CB 110 DELANTERAS NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$190,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
         "codigo": "REP1075",
         "descripcion": "BARRAS DR 150 DELANTERAS KCC",
         "marca": "Kcc",
@@ -1207,6 +1239,14 @@
         "marca": "Kcc",
         "precio": "$280,800.00",
         "imagen": "https://lh3.googleusercontent.com/d/11yONUdPL2T3tDm3w5iF9f6aA5ADWT1UC=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1395-G",
+        "descripcion": "BARRAS FZ 16/FZ 2.0 DELANTERAS NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$290,000.00",
+        "imagen": "",
         "etiqueta": ""
       },
       {
@@ -1263,6 +1303,22 @@
         "marca": "Kcc",
         "precio": "$187,200.00",
         "imagen": "https://lh3.googleusercontent.com/d/1RhaoTjJZDqL2jvQIX-w1OMZoEGo0erJd=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1327-G",
+        "descripcion": "BARRAS SZR150/SZR160 DELANTERAS NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$28,500.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1381-G",
+        "descripcion": "BARRAS XTZ 125 DELANTERAS NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$290,000.00",
+        "imagen": "",
         "etiqueta": ""
       },
       {
@@ -1754,6 +1810,14 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR1090-G",
+        "descripcion": "BOTADORES ANT NKD 141.3MM X2 NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$5,000.00",
+        "imagen": "https://lh3.googleusercontent.com/d/13rdIhyzxHNSEozM3dGvKqWFdbtaFZy4S=w300",
+        "etiqueta": ""
+      },
+      {
         "codigo": "PTR787",
         "descripcion": "BUJE PORTA SPROCKET AKT NKD NORTH PANTHR",
         "marca": "North Panthr",
@@ -1895,14 +1959,6 @@
         "marca": "Thunder",
         "precio": "$2,200.00",
         "imagen": "https://lh3.googleusercontent.com/d/1XsUhnFFsBnvOM_HKv6aeuEvBlTwzUKta=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "REP559",
-        "descripcion": "BUJIA TVS CR8E PULSAR-DISCOVER",
-        "marca": "Tvs",
-        "precio": "$3,900.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1NRqisvL7-xLUQOB0gYBQ4SQr38Ar3oLT=w300",
         "etiqueta": ""
       },
       {
@@ -2538,6 +2594,22 @@
         "etiqueta": ""
       },
       {
+        "codigo": "REP1142",
+        "descripcion": "CADENA 428H-138 DORADA ORING NORTH PANTHER",
+        "marca": "Panther",
+        "precio": "$42,500.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1g-BRIq_C2PhyHtCVrduBVLvvEyovmSt6=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "Rep213",
+        "descripcion": "CADENA 520H-120 DORADA NORTH PANTHER",
+        "marca": "Panther",
+        "precio": "$39,000.00",
+        "imagen": "https://lh3.googleusercontent.com/d/14yeGSG2x4_xyDt_qxXe_L2yy5acF6SeG=w300",
+        "etiqueta": ""
+      },
+      {
         "codigo": "Rep162",
         "descripcion": "CADENA 520H-120 NORTH PANTHR",
         "marca": "North Panthr",
@@ -2631,14 +2703,6 @@
         "marca": "North Panthr",
         "precio": "$6,000.00",
         "imagen": "https://lh3.googleusercontent.com/d/1uCzvmnY_grHSrPsfz-BKzMLGAULb-Zp1=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "Rep975",
-        "descripcion": "CAJA DE CAMBIOS AKT NKD 125 KCC",
-        "marca": "Kcc",
-        "precio": "$67,600.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1LEHkdbYaVvIYdhNCu6z9WFRlbOMbjJTL=w300",
         "etiqueta": ""
       },
       {
@@ -2762,11 +2826,35 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR1131-G",
+        "descripcion": "CAJA FILTRO AKT NKD 125 NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$15,000.00",
+        "imagen": "https://lh3.googleusercontent.com/d/112E3SOJYjtfhJ24Gq6XGSR8efGmAw1rP=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1132-G",
+        "descripcion": "CAMPANA AKT NKD 125 DELANTERA NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$42,000.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1S6fWZpn3p5PC4wyyWaDaBf-k6gJ4t8js=w300",
+        "etiqueta": ""
+      },
+      {
         "codigo": "Rep331",
         "descripcion": "CAMPANA AKT NKD 125 TRASERA KCC",
         "marca": "Kcc",
         "precio": "$85,300.00",
         "imagen": "https://lh3.googleusercontent.com/d/1SlQP-Y5NCAyI5VE7jx0NRoTLvNPHcqwF=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "REP1179",
+        "descripcion": "CAMPANA AX-100 TRASERA KCC",
+        "marca": "Kcc",
+        "precio": "$63,000.00",
+        "imagen": "",
         "etiqueta": ""
       },
       {
@@ -2794,6 +2882,14 @@
         "etiqueta": ""
       },
       {
+        "codigo": "Rep332",
+        "descripcion": "CAMPANA CRIPTON 115 TRASERA KCC",
+        "marca": "Kcc",
+        "precio": "$83,200.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1AX9wMNWBx1i3M1SJ1UTPel9noxzBNIoi=w300",
+        "etiqueta": ""
+      },
+      {
         "codigo": "PTR680",
         "descripcion": "CAMPANA DR 150 TRASERA NORTH PANTHR",
         "marca": "North Panthr",
@@ -2810,6 +2906,14 @@
         "etiqueta": ""
       },
       {
+        "codigo": "REP1181",
+        "descripcion": "CAMPANA LIBERO 125 TRASERA KCC",
+        "marca": "Kcc",
+        "precio": "$82,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
         "codigo": "PTR1012-G",
         "descripcion": "CAMPANA MRX 150 DELANTERA NORTH PANTHR",
         "marca": "North Panthr",
@@ -2823,6 +2927,14 @@
         "marca": "North Panthr",
         "precio": "$150,000.00",
         "imagen": "https://lh3.googleusercontent.com/d/1h7oqzNBYsscUYay6H0m-ZxelLLXBCZ9Z=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "REP1180",
+        "descripcion": "CAMPANA RX-115 TRASERA KCC",
+        "marca": "Kcc",
+        "precio": "$63,000.00",
+        "imagen": "",
         "etiqueta": ""
       },
       {
@@ -2858,11 +2970,27 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR1407-G",
+        "descripcion": "CAMPANA XR125/ XR150L /XR190L DELANTERA NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$56,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
         "codigo": "PTR862",
         "descripcion": "CAMPANA XTZ 125 TRASERA NORTH PANTHR",
         "marca": "North Panthr",
         "precio": "$140,400.00",
         "imagen": "https://lh3.googleusercontent.com/d/1QCG4x4Xkziu415WHF-D2WSiESILueD7N=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1451-G",
+        "descripcion": "CAMPANA XTZ 150 TRASERA NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$140,000.00",
+        "imagen": "",
         "etiqueta": ""
       },
       {
@@ -2919,6 +3047,14 @@
         "marca": "Kcc",
         "precio": "$2,300.00",
         "imagen": "https://lh3.googleusercontent.com/d/1p7RHj0ySrtIX1ptCFzVXET9NQejSPssM=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "Rep172",
+        "descripcion": "CAPUCHON UNIVERSAL GOMA ROJO KCC",
+        "marca": "Kcc",
+        "precio": "$1,800.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1unj1SM6ieq46Nycio7R7slSZfwnsiYWh=w300",
         "etiqueta": ""
       },
       {
@@ -3034,14 +3170,6 @@
         "etiqueta": ""
       },
       {
-        "codigo": "REP1156",
-        "descripcion": "CARBURADOR PULSAR-180 UG KCC",
-        "marca": "Kcc",
-        "precio": "$85,000.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1yy0wgXRdafTCiDwnQIGmRPZX1nsBTjFt=w300",
-        "etiqueta": ""
-      },
-      {
         "codigo": "REP1155",
         "descripcion": "CARBURADOR PZ-26 AKT 125 KCC",
         "marca": "Kcc",
@@ -3074,6 +3202,14 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR1128-G",
+        "descripcion": "CAUCHO REPOSAPIE AKT NKD 125 DELANTEROS NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$2,500.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1niBuI9ZyGF0-zk9DY16j9zI2TNAhokeV=w300",
+        "etiqueta": ""
+      },
+      {
         "codigo": "PTR945-G",
         "descripcion": "CAUCHOS DE CAMPANA CB110 NORTH PANTHR",
         "marca": "North Panthr",
@@ -3095,6 +3231,14 @@
         "marca": "North Panthr",
         "precio": "$3,800.00",
         "imagen": "https://lh3.googleusercontent.com/d/189QrIyMsZoX7pLywxp3WUL2bOToAbvtf=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "Rep184",
+        "descripcion": "CDI AKT 110 4 SALIDAS KCC",
+        "marca": "Kcc",
+        "precio": "$12,500.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1Lgp-huww_sTaY69WGABACmlZH3jGEOEs=w300",
         "etiqueta": ""
       },
       {
@@ -3322,6 +3466,14 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR1191-G",
+        "descripcion": "COCA STOP GN 125 NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$4,500.00",
+        "imagen": "https://lh3.googleusercontent.com/d/13Ln7PThUvNCFlLj7NYRSyjITf-HYvVb2=w300",
+        "etiqueta": ""
+      },
+      {
         "codigo": "PTR1025-G",
         "descripcion": "COLA MRX 150 NORTH PANTHR",
         "marca": "North Panthr",
@@ -3338,27 +3490,11 @@
         "etiqueta": ""
       },
       {
-        "codigo": "PTR1359-G",
-        "descripcion": "COLA XTZ 125 NORTH PANTHR",
-        "marca": "North Panthr",
-        "precio": "$13,000.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1nDElvYqKcSLQxLvSv62qnr8Th-_qykyC=w300",
-        "etiqueta": ""
-      },
-      {
         "codigo": "PTR1352-G",
         "descripcion": "COLA XTZ 150 NORTH PANTHR",
         "marca": "North Panthr",
         "precio": "$38,000.00",
         "imagen": "https://lh3.googleusercontent.com/d/1hxtqorUtT3ZcKolr4WKqpsv5FpsOHRMs=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "PTR765",
-        "descripcion": "COMANDO AKT NKD IZQ-DER (PAR) NORTH PANTHR",
-        "marca": "North Panthr",
-        "precio": "$21,850.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1TiH2Kkv_Piemfh_N42cYcXV_yX8RT3Ij=w300",
         "etiqueta": ""
       },
       {
@@ -3394,6 +3530,22 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR1419-G",
+        "descripcion": "COMANDO CRYPTON T115 FI DERECHO NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$5,500.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1431-G",
+        "descripcion": "COMANDO CRYPTON T115 FI IZQUIERDO NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$8,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
         "codigo": "PTR760-G",
         "descripcion": "COMANDO DR 150 IZQ-DER (PAR) NORTH PANTHR",
         "marca": "North Panthr",
@@ -3426,6 +3578,14 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR1329-G",
+        "descripcion": "COMANDO SZR 150/SZR 160 IZQ-DER (PAR) NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$28,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
         "codigo": "PTR400",
         "descripcion": "COMANDO UNIVERSAL IZQUIERO (PITOS LUCES Y DIRECCIONALES)",
         "marca": "Otros",
@@ -3447,6 +3607,14 @@
         "marca": "North Panthr",
         "precio": "$23,000.00",
         "imagen": "https://lh3.googleusercontent.com/d/1q1jh46vRtc1kggqhlVHrXJlVEQKAW6B0=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1429-G",
+        "descripcion": "CRANCK CRYPTON T115 FI NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$13,500.00",
+        "imagen": "",
         "etiqueta": ""
       },
       {
@@ -3511,6 +3679,14 @@
         "marca": "North Panthr",
         "precio": "$14,000.00",
         "imagen": "https://lh3.googleusercontent.com/d/1bVs1bFXOIMN_wrg2qWvK0XFDGO5Iq0P8=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1384-G",
+        "descripcion": "CRANK FZ 16 NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$15,000.00",
+        "imagen": "",
         "etiqueta": ""
       },
       {
@@ -3674,11 +3850,27 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR1342-G",
+        "descripcion": "DESLIZADOR DE CADENA SZR150/SZR160 NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$9,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
         "codigo": "PTR751",
         "descripcion": "DESLIZADOR DE CADENA TTR125/150/180/200 NORTH PANTHR",
         "marca": "North Panthr",
         "precio": "$9,400.00",
         "imagen": "https://lh3.googleusercontent.com/d/1Kgu7IsE-LTDky5vDAPnNXzZ0h_RXthHY=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1353-G",
+        "descripcion": "DESLIZADOR DE CADENA XTZ 150 NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$9,000.00",
+        "imagen": "",
         "etiqueta": ""
       },
       {
@@ -3831,6 +4023,22 @@
         "marca": "North Panthr",
         "precio": "$5,200.00",
         "imagen": "https://lh3.googleusercontent.com/d/1BqCUPcL0IIcsgECkFuflVEwt-OWwTz9X=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1320-G",
+        "descripcion": "DIRECCIONAL FZ 16/FZ 2.0 /SZR160 NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$1,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1194-G",
+        "descripcion": "DIRECCIONAL GN 125 NORTH PANTHER",
+        "marca": "Panther",
+        "precio": "$5,000.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1s5RUIFpNVKYuQchK6wcbqLNPXH3bOxGx=w300",
         "etiqueta": ""
       },
       {
@@ -4146,14 +4354,6 @@
         "etiqueta": ""
       },
       {
-        "codigo": "REP044",
-        "descripcion": "FAROLA GN NOVA",
-        "marca": "Otros",
-        "precio": "$31,200.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1cT0svwDKCyqPtUnljmEuXD2Sue-Sv4d6=w300",
-        "etiqueta": ""
-      },
-      {
         "codigo": "PTR1027-G",
         "descripcion": "FAROLA MRX 150 NORTH PANTHR",
         "marca": "North Panthr",
@@ -4207,14 +4407,6 @@
         "marca": "North Panthr",
         "precio": "$50,000.00",
         "imagen": "https://lh3.googleusercontent.com/d/1Ri1icT9mfvNJFKqi1F-_c42be8mqj-30=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "PTR024",
-        "descripcion": "FILTRO DE ACEITE CRYPTON 115 NORTH PANTHER",
-        "marca": "Panther",
-        "precio": "$1,800.00",
-        "imagen": "https://lh3.googleusercontent.com/d/16Fefk8171HmxVQx4ChkbuYqzfR0BDx2G=w300",
         "etiqueta": ""
       },
       {
@@ -4618,6 +4810,14 @@
         "etiqueta": ""
       },
       {
+        "codigo": "Rep280",
+        "descripcion": "FILTRO DE GASOLINA KCC",
+        "marca": "Kcc",
+        "precio": "$700.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1zsNxwcrtlG9qZp2AOQ1qePWfgnHCyhW1=w300",
+        "etiqueta": ""
+      },
+      {
         "codigo": "REP1122",
         "descripcion": "FRENO DISCO AGILITY 125 DEL KCC",
         "marca": "Kcc",
@@ -4711,6 +4911,14 @@
         "marca": "Kcc",
         "precio": "$36,400.00",
         "imagen": "https://lh3.googleusercontent.com/d/1Vw-S4K5Jwz__3RWesOwk4mSmSivpPeiT=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "REP1068",
+        "descripcion": "FRENO DISCO CRYPTON 115 DEL KCC",
+        "marca": "Kcc",
+        "precio": "$32,250.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1ZqPHGQELoPSqeD8mOtDpXMUl2CbZ_DEO=w300",
         "etiqueta": ""
       },
       {
@@ -4818,6 +5026,14 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR676",
+        "descripcion": "FRENO DISCO PULSAR 180 UG DEL NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$52,000.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1Z5c670zj37iJwIqdX197sZnjMeOLBpFd=w300",
+        "etiqueta": ""
+      },
+      {
         "codigo": "REP1046",
         "descripcion": "FRENO DISCO PULSAR 200NS DEL KCC",
         "marca": "Kcc",
@@ -4910,7 +5126,7 @@
         "descripcion": "FUSIBLES X100 25AMP (CUADRADO)",
         "marca": "Otros",
         "precio": "$5,200.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1zVkqMluBd-vTicsY6F7FOdFhWyP7pL2p=w300",
+        "imagen": "",
         "etiqueta": ""
       },
       {
@@ -4918,7 +5134,7 @@
         "descripcion": "FUSIBLES X100 30AMP (CUADRADO)",
         "marca": "Otros",
         "precio": "$5,200.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1zVkqMluBd-vTicsY6F7FOdFhWyP7pL2p=w300",
+        "imagen": "",
         "etiqueta": ""
       },
       {
@@ -5015,6 +5231,14 @@
         "marca": "North Panthr",
         "precio": "$9,900.00",
         "imagen": "https://lh3.googleusercontent.com/d/1J0xVitoAtdi3kPwCwj-TuYEjYRNUYQRN=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1137-G",
+        "descripcion": "GUARDA BARRO AKT NKD 125 TRASERO NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$24,000.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1qdLV3KJ1r-h8R_BbuwCWEPYzUE23rWF5=w300",
         "etiqueta": ""
       },
       {
@@ -5207,14 +5431,6 @@
         "marca": "North Panthr",
         "precio": "$13,000.00",
         "imagen": "https://lh3.googleusercontent.com/d/1XnbEX4r0JhBWUmmtIR8ig7zQRA4vbynu=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "PTR1073-G",
-        "descripcion": "JGO ESPEJOS DR 150 NORTH PANTHR",
-        "marca": "North Panthr",
-        "precio": "$13,000.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1h1wZ4EKz84XD1Cvd9Zk5AGhCN5oIWvE9=w300",
         "etiqueta": ""
       },
       {
@@ -5418,6 +5634,14 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR1441-G",
+        "descripcion": "KIT BALANCINES CRYPTON 115 NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$20,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
         "codigo": "REP1096",
         "descripcion": "KIT BALANCINES DISCOVER 125 ST KCC",
         "marca": "Kcc",
@@ -5447,6 +5671,14 @@
         "marca": "Kcc",
         "precio": "$29,200.00",
         "imagen": "https://lh3.googleusercontent.com/d/1KbAq5eHHEBbfaaT-sqTogE-9anV5GZqJ=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1318-G",
+        "descripcion": "KIT BALANCINES FZ 16/FAZER 150/SZR 150-160 NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$24,000.00",
+        "imagen": "",
         "etiqueta": ""
       },
       {
@@ -5970,14 +6202,6 @@
         "etiqueta": ""
       },
       {
-        "codigo": "PTR335",
-        "descripcion": "KIT DE ARRASTRE ACERADO BOXER CT100 KS 42T+14T 428HX124L NORTH PANTHR",
-        "marca": "North Panthr",
-        "precio": "$38,000.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1bSy_14lAIAP_Gjf-MTrlYjvtFuK8f5Q6=w300",
-        "etiqueta": ""
-      },
-      {
         "codigo": "PTR318",
         "descripcion": "KIT DE ARRASTRE ACERADO BROSS 125 54T+17T 428H-120L NORTH PANTHER",
         "marca": "Panther",
@@ -6122,14 +6346,6 @@
         "etiqueta": ""
       },
       {
-        "codigo": "PTR316",
-        "descripcion": "KIT DE ARRASTRE ACERADO VIVA/BEST 35T+14T 428H-120L NORTH PANTHER",
-        "marca": "Panther",
-        "precio": "$31,000.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1I1CrhBUuUSX_6qqMQnKCAM7t3XIXxSP6=w300",
-        "etiqueta": ""
-      },
-      {
         "codigo": "PTR331",
         "descripcion": "KIT DE ARRASTRE ACERADO XTZ 150 45T+14T 428H-132L NORTH PANTHER",
         "marca": "Panther",
@@ -6154,11 +6370,35 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR1307-G",
+        "descripcion": "KIT DE EMPAQUES COMPLETO FZ 16/SZR 160 NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$7,500.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
         "codigo": "PTR1143-G",
         "descripcion": "KIT DE EMPAQUES COMPLETO GN 125 NORTH PANTHR",
         "marca": "North Panthr",
         "precio": "$7,500.00",
         "imagen": "https://lh3.googleusercontent.com/d/1uqvfUI_N0matycWia2nwXNsDZsDdRG9J=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1093-G",
+        "descripcion": "KIT DE EMPAQUES COMPLETO NKD125 NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$7,500.00",
+        "imagen": "https://lh3.googleusercontent.com/d/16zeOO13cNQCkUfpv-VJ3byIVKhqYg0cK=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1361-G",
+        "descripcion": "KIT DE EMPAQUES COMPLETO YBR 125/XTZ 125 NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$7,000.00",
+        "imagen": "",
         "etiqueta": ""
       },
       {
@@ -6402,6 +6642,14 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR1336-G",
+        "descripcion": "KIT GUIAS CADENILLA FZ 16/FZ 2.0/SZR150-160 COMPLETA NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$18,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
         "codigo": "PTR739",
         "descripcion": "KIT GUIAS CADENILLA GN 125H NORTH PANTHR",
         "marca": "North Panthr",
@@ -6431,6 +6679,14 @@
         "marca": "North Panthr",
         "precio": "$8,850.00",
         "imagen": "https://lh3.googleusercontent.com/d/1YykXfVufoPs52r1AWcRyHUbq9Ul4eam6=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1323-G",
+        "descripcion": "KIT GUIAS CADENILLA/SZR150/SZR160 NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$9,000.00",
+        "imagen": "",
         "etiqueta": ""
       },
       {
@@ -6522,6 +6778,14 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR1324-G",
+        "descripcion": "KIT MEDIO DE EMPAQUES FZ 16/SZR 150/SZR 160 NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$2,400.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
         "codigo": "PTR933-G",
         "descripcion": "KIT RETENEDORES DE MOTOR CB110 NORTH PANTHR",
         "marca": "North Panthr",
@@ -6530,11 +6794,27 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR1309-G",
+        "descripcion": "KIT RETENEDORES DE MOTOR FZ 16/FZ 2.0/SZR 160 NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$3,500.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
         "codigo": "PTR1153-G",
         "descripcion": "KIT RETENEDORES DE MOTOR GN 125 NORTH PANTHR",
         "marca": "North Panthr",
         "precio": "$3,650.00",
         "imagen": "https://lh3.googleusercontent.com/d/1f4UZsaTI0q3o5lQ2gg2-D4wDChsLV6gN=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1362-G",
+        "descripcion": "KIT RETENEDORES DE MOTOR YBR 125/XTZ 125 NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$3,500.00",
+        "imagen": "",
         "etiqueta": ""
       },
       {
@@ -6714,6 +6994,14 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR1424-G",
+        "descripcion": "KIT TIJERA CRIPTON 110 -115 NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$8,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
         "codigo": "PTR624",
         "descripcion": "KIT TIJERA CRIPTON 115 NORTH PANTHR",
         "marca": "North Panthr",
@@ -6730,11 +7018,27 @@
         "etiqueta": ""
       },
       {
+        "codigo": "Rep040",
+        "descripcion": "KIT TORNILLOS SPROCKET AKT NKD KCC",
+        "marca": "Kcc",
+        "precio": "$2,000.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1nwUnLgdnUtDQGdkF8np9NM9H-5jaikya=w300",
+        "etiqueta": ""
+      },
+      {
         "codigo": "PTR228",
         "descripcion": "KIT TORNILLOS SPROCKET BOXER CT 100 (TORNILLO Y TUERCA) NORTH PANTHR",
         "marca": "North Panthr",
         "precio": "$1,600.00",
         "imagen": "https://lh3.googleusercontent.com/d/1QXDAisj6o8McHffsRouLWYs7MBjfou-k=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "Rep412",
+        "descripcion": "KIT TORNILLOS SPROCKET BOXER CT 100 KCC",
+        "marca": "Kcc",
+        "precio": "$2,500.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1wS9tNJ-UAXNp2YYPf9fyw0AO1rUufLoD=w300",
         "etiqueta": ""
       },
       {
@@ -7234,22 +7538,6 @@
         "etiqueta": ""
       },
       {
-        "codigo": "GEO045",
-        "descripcion": "LLANTA PANTHER 130/70-17 TL PISTERA",
-        "marca": "Panther",
-        "precio": "$112,500.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1U_HNVy7tPh8LSS1vgzLPYTaDg9k1G36e=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "GEO100",
-        "descripcion": "LLANTA PANTHER 130/70-17 TL SPORT",
-        "marca": "Panther",
-        "precio": "$116,000.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1_VfUPHixzTgxpoS-2pw23jXQV242jyRg=w300",
-        "etiqueta": ""
-      },
-      {
         "codigo": "GEO223",
         "descripcion": "LLANTA PANTHER 130/70-17 TL TIPO MICHELLIN",
         "marca": "Panther",
@@ -7626,14 +7914,6 @@
         "etiqueta": ""
       },
       {
-        "codigo": "GEO079",
-        "descripcion": "LLANTA PANTHER 90/90-18 TL TIPO MRF",
-        "marca": "Panther",
-        "precio": "$81,000.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1vPGVUj82HSygi7btPSr2jeSihIoI1pgx=w300",
-        "etiqueta": ""
-      },
-      {
         "codigo": "GEO043",
         "descripcion": "LLANTA PANTHER 90/90-18 TL TIPO PIRELLI",
         "marca": "Panther",
@@ -7946,6 +8226,22 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR1398-G",
+        "descripcion": "MANIGUETA FZ 16 IZQ-DER (PAR) NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$16,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1391-G",
+        "descripcion": "MANIGUETA FZ 16/ YBR 125/LIBERO 125 IZQUIERDA NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$4,500.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
         "codigo": "PTR1291-G",
         "descripcion": "MANIGUETA GN 125 IZQUIERDA CON SOPORTE NORTH PANTHR",
         "marca": "North Panthr",
@@ -8026,6 +8322,38 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR1221-G",
+        "descripcion": "MANIGUETA XTZ 125 IZQUIERDA NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$6,000.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1kIc8reMRuRZilIzOjed1Cmm1qjd5t-1W=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1369-G",
+        "descripcion": "MANIGUETA XTZ 125 DERECHA NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$5,500.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1375-G",
+        "descripcion": "MANIGUETA XTZ 125 IZQUIERDA CON SOPORTE NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$10,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1370-G",
+        "descripcion": "MANIGUETA XTZ 250/FAZER 250/FZ 125 IZQ-DER (PAR) NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$10,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
         "codigo": "PTR1186-G",
         "descripcion": "MANILARES GN 125 NORTH PANTHR",
         "marca": "North Panthr",
@@ -8055,6 +8383,14 @@
         "marca": "North Panthr",
         "precio": "$12,000.00",
         "imagen": "https://lh3.googleusercontent.com/d/1ewagh72dj6KlIofkdaYiX0HiXOp6Kpze=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1444-G",
+        "descripcion": "MICRO SWITCH FRENO CRYPTON T115/CRYPTON FI NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$4,000.00",
+        "imagen": "",
         "etiqueta": ""
       },
       {
@@ -8138,6 +8474,14 @@
         "etiqueta": ""
       },
       {
+        "codigo": "REP1178",
+        "descripcion": "MONOSHOCK XTZ 125 KCC",
+        "marca": "Kcc",
+        "precio": "$150,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
         "codigo": "PTR932-G",
         "descripcion": "MORDAZA CB 110 NORTH PANTHR",
         "marca": "North Panthr",
@@ -8162,11 +8506,11 @@
         "etiqueta": ""
       },
       {
-        "codigo": "PTR1364-G",
-        "descripcion": "MORDAZA XTZ125 NORTH PANTHR",
+        "codigo": "PTR1347-G",
+        "descripcion": "MORDAZA SZR150/SZR160 NORTH PANTHR",
         "marca": "North Panthr",
-        "precio": "$46,000.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1ENXTISayEb4YAT4But47Ea4MbDWPbZQN=w300",
+        "precio": "$39,000.00",
+        "imagen": "",
         "etiqueta": ""
       },
       {
@@ -8538,6 +8882,14 @@
         "etiqueta": ""
       },
       {
+        "codigo": "Rep913",
+        "descripcion": "PASTILLAS DE FRENO BEST-CBF-APACHE DEL KCC",
+        "marca": "Kcc",
+        "precio": "$4,450.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1MMKrt7t_-y2qKx9t1sO3FrVM8F5FK72h=w300",
+        "etiqueta": ""
+      },
+      {
         "codigo": "PTR607",
         "descripcion": "PASTILLAS DE FRENO BWS 125X MOTARD NORTH PANTHR",
         "marca": "North Panthr",
@@ -8786,6 +9138,14 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR1433-G",
+        "descripcion": "PEDAL FRENO CRYPTON T115 FI NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$13,500.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
         "codigo": "PTR700",
         "descripcion": "PEDAL FRENO DR 150 NORTH PANTHR",
         "marca": "North Panthr",
@@ -8815,6 +9175,14 @@
         "marca": "North Panthr",
         "precio": "$9,000.00",
         "imagen": "https://lh3.googleusercontent.com/d/18Y9jtcaA6rAkppWCVgL_TEfVzRUL2833=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1168-G",
+        "descripcion": "PEDAL FRENO GN 125 NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$10,500.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1y4_cyUkjfaBGv8E1hLeKsnZoHwrzTz0H=w300",
         "etiqueta": ""
       },
       {
@@ -9002,6 +9370,14 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR1122-G",
+        "descripcion": "PITO 12V UNIVERSAL CON BASE NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$5,000.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1eWlJXMzF4eOzTIC5jI4rPRdDd5TPgCji=w300",
+        "etiqueta": ""
+      },
+      {
         "codigo": "Rep481",
         "descripcion": "PITO 12V UNIVERSAL KCC",
         "marca": "Kcc",
@@ -9055,6 +9431,14 @@
         "marca": "North Panthr",
         "precio": "$45,800.00",
         "imagen": "https://lh3.googleusercontent.com/d/1NfihG9NPQsj6JT4iddxXtJ-RSSd0OWih=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "Rep482",
+        "descripcion": "PLATO BOBINA BOXER CT 100 KCC",
+        "marca": "Kcc",
+        "precio": "$45,800.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1nUgNWR2m1L8dRTZwPsTb_SzKCHT3XbHU=w300",
         "etiqueta": ""
       },
       {
@@ -9210,6 +9594,22 @@
         "etiqueta": ""
       },
       {
+        "codigo": "Rep1184",
+        "descripcion": "PORTA BANDAS AX-100 DELENATERO KCC",
+        "marca": "Kcc",
+        "precio": "$29,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "REP1185",
+        "descripcion": "PORTA BANDAS AX-100 TRASERO KCC",
+        "marca": "Kcc",
+        "precio": "$24,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
         "codigo": "Rep487",
         "descripcion": "PORTA BANDAS BOXER CT 100 DELENATERO KCC",
         "marca": "Kcc",
@@ -9263,6 +9663,14 @@
         "marca": "North Panthr",
         "precio": "$26,000.00",
         "imagen": "https://lh3.googleusercontent.com/d/1E_tHeM1VR816EWPihXUR-C1neE9Zeaha=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1346-G",
+        "descripcion": "PORTA BANDAS FZ16 /SZR150 /SZR160 COMPLETO TRASERO NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$51,000.00",
+        "imagen": "",
         "etiqueta": ""
       },
       {
@@ -9378,19 +9786,19 @@
         "etiqueta": ""
       },
       {
-        "codigo": "Rep492",
-        "descripcion": "PORTA SPROKET AKT NKD 125 KCC",
-        "marca": "Kcc",
-        "precio": "$22,900.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1vJsaZj13Xy_bEkAHjel5T1vvu5nEy6E5=w300",
-        "etiqueta": ""
-      },
-      {
         "codigo": "PTR186",
         "descripcion": "PORTA SPROKET AKT NKD 125 NORTH PANTHR",
         "marca": "North Panthr",
         "precio": "$20,700.00",
         "imagen": "https://lh3.googleusercontent.com/d/1SZjPDeWH-sp5Gkb9TLkDqhh5npuV8Ugo=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "Rep1183",
+        "descripcion": "PORTA SPROKET AX-100 KCC",
+        "marca": "Kcc",
+        "precio": "$26,000.00",
+        "imagen": "",
         "etiqueta": ""
       },
       {
@@ -9466,6 +9874,14 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR1181-G",
+        "descripcion": "PORTA SPROKET GN 125 NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$24,000.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1bY7P4zj5RBLJfYOwrHztMfeLk3TpPxUi=w300",
+        "etiqueta": ""
+      },
+      {
         "codigo": "Rep335",
         "descripcion": "PORTA SPROKET PULSAR 180 UG KCC",
         "marca": "Kcc",
@@ -9479,6 +9895,14 @@
         "marca": "Kcc",
         "precio": "$33,000.00",
         "imagen": "https://lh3.googleusercontent.com/d/11E4aw6TpyDVU-lK9bQcsAOfjlU2y4vca=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "Rep1182",
+        "descripcion": "PORTA SPROKET RX-115 KCC",
+        "marca": "Kcc",
+        "precio": "$26,000.00",
+        "imagen": "",
         "etiqueta": ""
       },
       {
@@ -9535,14 +9959,6 @@
         "marca": "North Panthr",
         "precio": "$67,600.00",
         "imagen": "https://lh3.googleusercontent.com/d/1WtXBVaP9omb6Dqvu5hp-hcFCNPxK8psj=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "PTR1390-G",
-        "descripcion": "PRENSA CLUTCH FZ16 / FZ2,0 NORTH PANTHR",
-        "marca": "North Panthr",
-        "precio": "$50,000.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1sXkhNWfHKU2FgefS_xZrQEv1uBakUtCi=w300",
         "etiqueta": ""
       },
       {
@@ -9658,19 +10074,19 @@
         "etiqueta": ""
       },
       {
-        "codigo": "PTR1387-G",
-        "descripcion": "PROTECTOR MOFLE FZ16 (GRIS) NORTH PANTHR",
-        "marca": "North Panthr",
-        "precio": "$22,000.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1yjIKuGdhFM05XWH3xAH8npfQWhJcRm7q=w300",
-        "etiqueta": ""
-      },
-      {
         "codigo": "PTR1386-G",
-        "descripcion": "PROTECTOR MOFLE FZ16 (PUNTERA) NORTH PANTHR",
+        "descripcion": "PROTECTOR MOFLE FZ16 (PUNTERA HASTA MODELO 2015) NORTH PANTHR",
         "marca": "North Panthr",
         "precio": "$11,500.00",
         "imagen": "https://lh3.googleusercontent.com/d/1S8BrQcDVu_TcK0RsdPWtxDrz9Bb17kSd=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1387-G",
+        "descripcion": "PROTECTOR MOFLE FZ16 (GRIS HASTA MODELO 2015) NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$22,000.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1yjIKuGdhFM05XWH3xAH8npfQWhJcRm7q=w300",
         "etiqueta": ""
       },
       {
@@ -10042,11 +10458,27 @@
         "etiqueta": ""
       },
       {
+        "codigo": "Rep505",
+        "descripcion": "RELAY DE ARRANQUE UNIVERSAL KCC",
+        "marca": "Kcc",
+        "precio": "$9,200.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1-43I-OYZ2Lc8hYn_wt0sMsUG8gYGS9r9=w300",
+        "etiqueta": ""
+      },
+      {
         "codigo": "PTR1045-G",
         "descripcion": "RELAY DE ARRANQUE XR 150L NORTH PANTHR",
         "marca": "North Panthr",
         "precio": "$13,000.00",
         "imagen": "https://lh3.googleusercontent.com/d/1JrdqiAx3pUQL-IXJ8t6Wi9daArEk3dXz=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1129-G",
+        "descripcion": "REPOSAPIE AKT NKD 125 TRASERO NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$5,500.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1q8wdImK7JMcQZIVUPery8TqgkD4VKl-T=w300",
         "etiqueta": ""
       },
       {
@@ -10114,19 +10546,43 @@
         "etiqueta": ""
       },
       {
+        "codigo": "REP1177",
+        "descripcion": "REPOSAPIE GN 125 DELANTERO KCC",
+        "marca": "Kcc",
+        "precio": "$23,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1176-G",
+        "descripcion": "REPOSAPIE GN 125 DELANTEROS NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$13,000.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1l0HummAD9jkgSu_DNLXF19wcL1O-aD3I=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "Rep506",
+        "descripcion": "REPOSAPIE GN 125 TRASERO KCC",
+        "marca": "Kcc",
+        "precio": "$7,300.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1jJYfReKx_79C5Zzp353NFRRX15fFPjjo=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1177-G",
+        "descripcion": "REPOSAPIE GN 125 TRASERO NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$5,500.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1U_5gUPJu2Xe2ADzAqnQMiAvYAsPaSQdJ=w300",
+        "etiqueta": ""
+      },
+      {
         "codigo": "Rep310",
         "descripcion": "REPOSAPIE MRX 125-150 DELANTERO KCC",
         "marca": "Kcc",
         "precio": "$22,900.00",
         "imagen": "https://lh3.googleusercontent.com/d/1_otmpRUxz1dbS7uwdAakLBluuRSvPkdm=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "PTR778-G",
-        "descripcion": "REPOSAPIE NKD 125/CG125/FT125 CENTRAL COMPLETO NORTH PANTHR",
-        "marca": "North Panthr",
-        "precio": "$23,000.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1Vbdo7q7Q-zeJmnaMrcl3jsvP_joy1INx=w300",
         "etiqueta": ""
       },
       {
@@ -10218,6 +10674,22 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR1325-G",
+        "descripcion": "RETENEDORES DE BARRAS 33*46*11 2PCS BWS125/BWS125X/ BWS125FI/SZR150-160 NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$2,500.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1367-G",
+        "descripcion": "RETENEDORES DE BARRAS 35*48*11 2PCS XTZ125/NXR12/DT125/KMX125/XL250/XT225 NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$2,500.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
         "codigo": "Rep507",
         "descripcion": "RETENEDORES DE BARRAS AX-100/VIVAX 115 (PAR) 27*39*10.5 KCC",
         "marca": "Kcc",
@@ -10250,11 +10722,115 @@
         "etiqueta": ""
       },
       {
+        "codigo": "REP1187",
+        "descripcion": "RIN DE ALUMINIO 160X17 (NEGRO) KCC",
+        "marca": "Kcc",
+        "precio": "$95,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "Rep1186",
+        "descripcion": "RIN DE ALUMINIO 160X17 KCC",
+        "marca": "Kcc",
+        "precio": "$95,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "REP1189",
+        "descripcion": "RIN DE ALUMINIO 160X18 (NEGRO) KCC",
+        "marca": "Kcc",
+        "precio": "$98,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "Rep1188",
+        "descripcion": "RIN DE ALUMINIO 160X18 KCC",
+        "marca": "Kcc",
+        "precio": "$98,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "Rep1190",
+        "descripcion": "RIN DE ALUMINIO 185X17 KCC",
+        "marca": "Kcc",
+        "precio": "$100,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "REP1193",
+        "descripcion": "RIN DE ALUMINIO 185X18 (NEGRO) KCC",
+        "marca": "Kcc",
+        "precio": "$103,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "Rep1192",
+        "descripcion": "RIN DE ALUMINIO 185X18 KCC",
+        "marca": "Kcc",
+        "precio": "$103,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "REP1195",
+        "descripcion": "RIN DE ALUMINIO 185X19 (NEGRO) KCC",
+        "marca": "Kcc",
+        "precio": "$110,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "Rep1194",
+        "descripcion": "RIN DE ALUMINIO 185X19 KCC",
+        "marca": "Kcc",
+        "precio": "$110,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "REP1197",
+        "descripcion": "RIN DE ALUMINIO 215X18 (NEGRO) KCC",
+        "marca": "Kcc",
+        "precio": "$110,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "Rep1196",
+        "descripcion": "RIN DE ALUMINIO 215X18 KCC",
+        "marca": "Kcc",
+        "precio": "$110,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
         "codigo": "REP1143",
         "descripcion": "RIN DE ASPA ARSEN 150 KEEWAY TRASERO KCC",
         "marca": "Kcc",
         "precio": "$190,000.00",
         "imagen": "https://lh3.googleusercontent.com/d/18xUQhO9VHZLQP0_z8Dqzxb4IFXezR0Yx=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1446-G",
+        "descripcion": "RIN DE ASPA BERA SBR150 DELANTERO NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$200,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1445-G",
+        "descripcion": "RIN DE ASPA BERA SBR150 TRASERO NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$205,000.00",
+        "imagen": "",
         "etiqueta": ""
       },
       {
@@ -10330,6 +10906,14 @@
         "etiqueta": ""
       },
       {
+        "codigo": "REP1033",
+        "descripcion": "RIN DE ASPA LIBERO 125 TRASERO KCC",
+        "marca": "Kcc",
+        "precio": "$197,600.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1HdIETlcYN0PVg-S-l_yK-Ckw7k2sf8kv=w300",
+        "etiqueta": ""
+      },
+      {
         "codigo": "PTR342",
         "descripcion": "RIN DE ASPA LIBERO 125 TRASERO NORTH PANTHR",
         "marca": "North Panthr",
@@ -10383,14 +10967,6 @@
         "marca": "Panther",
         "precio": "$48,900.00",
         "imagen": "https://lh3.googleusercontent.com/d/1F2idOdNWNJUZzmV2atJJNrkiLnl1xw2H=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "PTR078",
-        "descripcion": "RIN DE HIERRO 160X18 NORTH PANTHER",
-        "marca": "Panther",
-        "precio": "$49,950.00",
-        "imagen": "https://lh3.googleusercontent.com/d/17PN1JSx9fVIJE2LRzSne4zllTkq8nXoe=w300",
         "etiqueta": ""
       },
       {
@@ -11194,6 +11770,14 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR1193-G",
+        "descripcion": "STOP GN 125 NOVA COMPLETO NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$24,000.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1mwv2GfHcKpE5d8N2EBZRkehLbl1q4qmK=w300",
+        "etiqueta": ""
+      },
+      {
         "codigo": "REP1023",
         "descripcion": "STOP LIBERO-125 KCC",
         "marca": "Kcc",
@@ -11882,6 +12466,22 @@
         "etiqueta": ""
       },
       {
+        "codigo": "PTR1339-G",
+        "descripcion": "TUBOS TELESCOPIO SZR150/SZR160 (CROMOS) NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$110,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "PTR1380-G",
+        "descripcion": "TUBOS TELESCOPIO XTZ125 (CROMOS) NORTH PANTHR",
+        "marca": "North Panthr",
+        "precio": "$110,000.00",
+        "imagen": "",
+        "etiqueta": ""
+      },
+      {
         "codigo": "Rep102",
         "descripcion": "VALVULAS SELLOMATIC (RECTA)",
         "marca": "Otros",
@@ -12020,27 +12620,11 @@
         "etiqueta": ""
       },
       {
-        "codigo": "JD511211",
-        "descripcion": "ARBOL DE LEVAS COMPLETO PULSAR 135 ORIGINAL BAJAJ",
-        "marca": "Bajaj",
-        "precio": "$48,500.00",
-        "imagen": "https://lh3.googleusercontent.com/d/17plK-9NjR0l0k3vjNK5NpdGnBzTN_RCd=w300",
-        "etiqueta": ""
-      },
-      {
         "codigo": "DZ101075",
         "descripcion": "ARBOL DE LEVAS PLATINO 100 - BOXER CT 100 ORIGINAL BAJAJ",
         "marca": "Bajaj",
         "precio": "$41,000.00",
         "imagen": "https://lh3.googleusercontent.com/d/1ZQw11RBjaHlvuyikNY8qehzfRXt-kRGq=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "DU101190",
-        "descripcion": "BALANCIN BOXER CT/PLATINO 100 BAJAJ",
-        "marca": "Bajaj",
-        "precio": "$28,100.00",
-        "imagen": "https://lh3.googleusercontent.com/d/11PF_As4LMwC8Wki1YYSmbMumoHOia8LT=w300",
         "etiqueta": ""
       },
       {
@@ -12244,14 +12828,6 @@
         "etiqueta": ""
       },
       {
-        "codigo": "31151026",
-        "descripcion": "BUJE CAMPANA TRASERA ORIGINAL BAJAJ",
-        "marca": "Bajaj",
-        "precio": "$2,800.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1Rpi8EeAXTGzsRS7JJxGhSIpp37sdvYvO=w300",
-        "etiqueta": ""
-      },
-      {
         "codigo": "DD111018",
         "descripcion": "BUJIA BOXER CT ORIGINAL BAJAJ",
         "marca": "Bajaj",
@@ -12265,14 +12841,6 @@
         "marca": "Bajaj",
         "precio": "$8,100.00",
         "imagen": "https://lh3.googleusercontent.com/d/18wb0mO5pfW0RlKyBar4YYly5ABuqTir0=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "JG351209",
-        "descripcion": "BUJIA PULSAR 200 NS ORIGINAL BAJAJ",
-        "marca": "Bajaj",
-        "precio": "$21,400.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1wd4ccShPPtyS3uftUw2Ik7-vmOZ4LFlV=w300",
         "etiqueta": ""
       },
       {
@@ -12599,7 +13167,7 @@
         "codigo": "DM101140",
         "descripcion": "EMPAQUE TAPA CLUTCH BOXER CT (PAQ X10 UND) ORIGINAL BAJAJ",
         "marca": "Bajaj",
-        "precio": "$4,900.00",
+        "precio": "$49,000.00",
         "imagen": "https://lh3.googleusercontent.com/d/1Tl5BW6W08IMUi97wCQokJ_ozj-Tg8Ucm=w300",
         "etiqueta": ""
       },
@@ -12673,14 +13241,6 @@
         "marca": "Bajaj",
         "precio": "$6,100.00",
         "imagen": "https://lh3.googleusercontent.com/d/1-W6ze6KU_Ljq6r12bcYpjKnS8hEPwgDT=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "PF581135",
-        "descripcion": "FILTRO DE AIRE BOXER CT 102 KS,ES ORIGINAL BAJAJ",
-        "marca": "Bajaj",
-        "precio": "$15,300.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1wyipYpLpYnTqbjKrJXuESPlXx5BaM2uO=w300",
         "etiqueta": ""
       },
       {
@@ -13156,14 +13716,6 @@
         "etiqueta": ""
       },
       {
-        "codigo": "36JZ0023",
-        "descripcion": "PRENSA DE CLUTCH DISCOVER 125 +, DISCOVER 125 ST, BOXER BM100 ES, PLATINO 110 TRITEC ORIGINAL BAJA",
-        "marca": "Otros",
-        "precio": "$79,700.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1tlduow0BfY2RipHJpFE7sFQdFP7rm-vY=w300",
-        "etiqueta": ""
-      },
-      {
         "codigo": "JK402000",
         "descripcion": "REGULADOR DISCOVER 125+ ,DISCOVER 100 ORIGINAL BAJAJ",
         "marca": "Bajaj",
@@ -13553,7 +14105,7 @@
         "codigo": "DG-1014-98-H",
         "descripcion": "ARANDELA TAPON DE ACEITE PULSAR 180 UG BOXER CT (PAQ X 20 UND ) HARKES",
         "marca": "Harkes",
-        "precio": "$8,000.000",
+        "precio": "$8.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1jzX7hsg5cKUOiPby38GJoyqSB606U5_O=w300",
         "etiqueta": ""
       },
@@ -13561,7 +14113,7 @@
         "codigo": "DD-1010-63-H",
         "descripcion": "ARBOL DE LEVAS BOXER CT100 HARKES",
         "marca": "Harkes",
-        "precio": "$29,900.000",
+        "precio": "$29.900,00",
         "imagen": "https://lh3.googleusercontent.com/d/1ipp_EnCa5ZTamUVhFog2RQhs7jMCpXMj=w300",
         "etiqueta": ""
       },
@@ -13569,7 +14121,7 @@
         "codigo": "5TS-E2170-00-00-H",
         "descripcion": "ARBOL DE LEVAS LIBERO 110 HARKES",
         "marca": "Harkes",
-        "precio": "$36,000.000",
+        "precio": "$36.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1JEsymCZ_dGoyf6MS2B_vOs4vIwdEycxA=w300",
         "etiqueta": ""
       },
@@ -13577,7 +14129,7 @@
         "codigo": "14430-KSP-910-H",
         "descripcion": "BALANCINES DE VALVULA CBF 125 HARKES",
         "marca": "Harkes",
-        "precio": "$20,300.000",
+        "precio": "$20.300,00",
         "imagen": "https://lh3.googleusercontent.com/d/1oiK92zGl_-N5zvTy6rPKMQOmRoILKRGY=w300",
         "etiqueta": ""
       },
@@ -13585,7 +14137,7 @@
         "codigo": "DH-1010-40-H",
         "descripcion": "BALANCINES PULSAR 150 / 180 HARKES",
         "marca": "Harkes",
-        "precio": "$17,700.000",
+        "precio": "$17.700,00",
         "imagen": "https://lh3.googleusercontent.com/d/1xhKkzXiMZ1Em8GEuAeUOtYTL1LT6PxUI=w300",
         "etiqueta": ""
       },
@@ -13593,23 +14145,23 @@
         "codigo": "39-2403-20-H",
         "descripcion": "BALINERA CLUTCH BOXER CT 100 (PAQ X 10 UND) HARKES",
         "marca": "Harkes",
-        "precio": "$32,000.000",
+        "precio": "$32.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1lSleW7dRPUz0SUa1hEKKneKsksXpE-1J=w300",
         "etiqueta": ""
       },
       {
-        "codigo": "30-1510-37-30151069-H",
+        "codigo": "30-1510-37/30151069",
         "descripcion": "BANDAS FRENO DISCOVER-PULSAR HARKES",
         "marca": "Harkes",
-        "precio": "$10,000.000",
+        "precio": "$10.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1RgSp-bjq9b639_ehj-tYfht2rJyhXNC5=w300",
         "etiqueta": ""
       },
       {
-        "codigo": "PA-1210-22-23-H",
+        "codigo": "PA-1210-22/23-H",
         "descripcion": "BOTELLAS BARRA SUSPENSIÓN DISCOVER 100 HARKES",
         "marca": "Harkes",
-        "precio": "$96,400.000",
+        "precio": "$96.400,00",
         "imagen": "https://lh3.googleusercontent.com/d/1ipso7BQVP_mVehuiJJOcDthifV_5N1sk=w300",
         "etiqueta": ""
       },
@@ -13617,7 +14169,7 @@
         "codigo": "DP-1011-55-H",
         "descripcion": "BUJE PIÑON SALIDA BOXER CT-BM-DISCOVER (PAQ X 10 UND) HARKES",
         "marca": "Harkes",
-        "precio": "$17,000.000",
+        "precio": "$17.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/15Co6IQMWJUQamSdpl9WybI0AC3ZVcC8j=w300",
         "etiqueta": ""
       },
@@ -13625,7 +14177,7 @@
         "codigo": "39-2562-20-H",
         "descripcion": "CANASTILLA CLUTCH BOXER BM 150 (PAQ X 10 UND) HARKES",
         "marca": "Harkes",
-        "precio": "$25,000.000",
+        "precio": "$25.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1_BeLOWEbi17Msvz8aUhgFg1rUJmhjuFf=w300",
         "etiqueta": ""
       },
@@ -13633,7 +14185,7 @@
         "codigo": "39-1008-20-H",
         "descripcion": "CANASTILLA CLUTCH BOXER CT 100 (PAQ X 10 UND) HARKES",
         "marca": "Harkes",
-        "precio": "$25,000.000",
+        "precio": "$25.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/11LfkqbIJ4Jpk1zZZz6renfewbb7u0Nzq=w300",
         "etiqueta": ""
       },
@@ -13641,7 +14193,7 @@
         "codigo": "DD-1110-48-H",
         "descripcion": "CAPUCHON BUJIA BOXER CT 100 HARKES",
         "marca": "Harkes",
-        "precio": "$4,300.000",
+        "precio": "$4.300,00",
         "imagen": "https://lh3.googleusercontent.com/d/1CY9uct3DB2VjnzW-S2PIBmEZiiRdIK7k=w300",
         "etiqueta": ""
       },
@@ -13649,7 +14201,7 @@
         "codigo": "DH-1110-15-H",
         "descripcion": "CAPUCHON BUJIA PULSAR 200 Ns HARKES",
         "marca": "Harkes",
-        "precio": "$1,700.000",
+        "precio": "$1.700,00",
         "imagen": "https://lh3.googleusercontent.com/d/1doQgPQYY2LJ4D-bW_MHx0KLedVyN4nj0=w300",
         "etiqueta": ""
       },
@@ -13657,7 +14209,7 @@
         "codigo": "06410-KSP-900-H",
         "descripcion": "CAUCHOS DE CAMPANA CBF150 HARKES",
         "marca": "Harkes",
-        "precio": "$5,100.000",
+        "precio": "$5.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/16Y2WpJlSfRwUgaZ223A1bF_ZegLxC91c=w300",
         "etiqueta": ""
       },
@@ -13665,7 +14217,7 @@
         "codigo": "35-1610-60-H",
         "descripcion": "CHAPETA PLATINA CARENAJE BOXER (PAQ X 4 UND) HARKES",
         "marca": "Harkes",
-        "precio": "$2,000.000",
+        "precio": "$2.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1aUSLugiI8gIBWJ4qTlCgAhrkaD17JYd3=w300",
         "etiqueta": ""
       },
@@ -13673,7 +14225,7 @@
         "codigo": "DF-2011-41-H",
         "descripcion": "COCA STOP BOXER BM100 BM150 HARKES",
         "marca": "Harkes",
-        "precio": "$5,100.000",
+        "precio": "$5.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/1sfGqx46ff3VRlgEFrPdevlsfhetJklai=w300",
         "etiqueta": ""
       },
@@ -13681,7 +14233,7 @@
         "codigo": "DU-2010-66-H",
         "descripcion": "COCA STOP BOXER CT 100 HARKES",
         "marca": "Harkes",
-        "precio": "$5,100.000",
+        "precio": "$5.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/1V_gB0XpJHQAqYkwzY3tK23dfjWtnBw7z=w300",
         "etiqueta": ""
       },
@@ -13689,7 +14241,7 @@
         "codigo": "33703-KWS-901-H",
         "descripcion": "COCA STOP CB 110 HARKES",
         "marca": "Harkes",
-        "precio": "$7,100.000",
+        "precio": "$7.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/1kr3c46dEb6c644zvUu3PPGH6rw_jsH9c=w300",
         "etiqueta": ""
       },
@@ -13697,7 +14249,7 @@
         "codigo": "33703-KST-941S-H",
         "descripcion": "COCA STOP ECO DELUXE HARKES",
         "marca": "Harkes",
-        "precio": "$6,100.000",
+        "precio": "$6.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/1JvDBvx22MSBwdsz58tNNyuPwjENN4_A-=w300",
         "etiqueta": ""
       },
@@ -13705,7 +14257,7 @@
         "codigo": "3340A-KVH-900-H",
         "descripcion": "DIRECCIONAL DELANTERA DERECHA SPLENDOR NXG HARKES",
         "marca": "Harkes",
-        "precio": "$6,400.000",
+        "precio": "$6.400,00",
         "imagen": "https://lh3.googleusercontent.com/d/1quUr5I_bFGGIc9bU47xjaIx1_ONq6JMq=w300",
         "etiqueta": ""
       },
@@ -13713,15 +14265,15 @@
         "codigo": "1PM-H3320-10-H",
         "descripcion": "DIRECCIONAL DELANTERA DERECHA XTZ 125 SZ 16 HARKES",
         "marca": "Harkes",
-        "precio": "$5,400.000",
-        "imagen": "https://lh3.googleusercontent.com/d/1tu2uCIHn0wART6o01Cy5z7JivCU5WJ7W=w300",
+        "precio": "$5.400,00",
+        "imagen": "",
         "etiqueta": ""
       },
       {
         "codigo": "3360A-KVH-900-H",
         "descripcion": "DIRECCIONAL DELANTERA IZQUIERDA SPLENDOR NXG HARKES",
         "marca": "Harkes",
-        "precio": "$6,400.000",
+        "precio": "$6.400,00",
         "imagen": "https://lh3.googleusercontent.com/d/1FfTMC84wa6qLd_HoqTvAyfHt0sbjNdOj=w300",
         "etiqueta": ""
       },
@@ -13729,15 +14281,15 @@
         "codigo": "1PM-H3310-10-H",
         "descripcion": "DIRECCIONAL DELANTERA IZQUIERDA SZ RR 150 HARKES",
         "marca": "Harkes",
-        "precio": "$5,400.000",
-        "imagen": "https://lh3.googleusercontent.com/d/1--V5F8uGW51YMfdRs9z1icn7TkQs4twL=w300",
+        "precio": "$5.400,00",
+        "imagen": "",
         "etiqueta": ""
       },
       {
         "codigo": "22321-KWB-601-H",
         "descripcion": "DISCOS SEPARADORES CLUTCH CB110 CB125 HARKES",
         "marca": "Harkes",
-        "precio": "$5,400.000",
+        "precio": "$5.400,00",
         "imagen": "https://lh3.googleusercontent.com/d/1d0C9KThbzhEH7PO1JK5rjHydmkMlG5Cq=w300",
         "etiqueta": ""
       },
@@ -13745,7 +14297,7 @@
         "codigo": "30-1010-96-H",
         "descripcion": "DISCOS SEPARADORES CLUTCH PLATINA 100 HARKES",
         "marca": "Harkes",
-        "precio": "$2,200.000",
+        "precio": "$2.200,00",
         "imagen": "https://lh3.googleusercontent.com/d/1ETsyeFk65W33Bd2gBrVtHF2o3qz22Lyk=w300",
         "etiqueta": ""
       },
@@ -13753,7 +14305,7 @@
         "codigo": "22311-107-000-H",
         "descripcion": "DISCOS SEPARADORES CLUTCH SPLEDOR NXG ECO DELUXE HARKES",
         "marca": "Harkes",
-        "precio": "$5,400.000",
+        "precio": "$5.400,00",
         "imagen": "https://lh3.googleusercontent.com/d/1yXa1SjOKz8KHJQ9cLFgepli3ByV4YzGH=w300",
         "etiqueta": ""
       },
@@ -13761,7 +14313,7 @@
         "codigo": "24610-KST-940-H",
         "descripcion": "EJE DE CAMBIOS ECO DELUXE 100 HARKES",
         "marca": "Harkes",
-        "precio": "$13,500.000",
+        "precio": "$13.500,00",
         "imagen": "https://lh3.googleusercontent.com/d/1q7tatFsjilAAAhuvHOmqDupSW5Rhj22P=w300",
         "etiqueta": ""
       },
@@ -13769,7 +14321,7 @@
         "codigo": "DX-1010-46-H",
         "descripcion": "EJE PIÑON DE SALIDA BOXER CT 36T HARKES",
         "marca": "Harkes",
-        "precio": "$29,600.000",
+        "precio": "$29.600,00",
         "imagen": "https://lh3.googleusercontent.com/d/12Oy6rj08eQz9yIkdA7xKOtJSSEsR5vie=w300",
         "etiqueta": ""
       },
@@ -13777,7 +14329,7 @@
         "codigo": "23221-GF6-000-H",
         "descripcion": "EJE PIÑON DE SALIDA DE CD100 ECO HARKES",
         "marca": "Harkes",
-        "precio": "$13,500.000",
+        "precio": "$13.500,00",
         "imagen": "https://lh3.googleusercontent.com/d/1J-G03VI4OzE5sTH3poeishe4PRdyFvqQ=w300",
         "etiqueta": ""
       },
@@ -13785,7 +14337,7 @@
         "codigo": "DU-1012-14-H",
         "descripcion": "EJE PIÑON DE SALIDA DEL BOXER CT 100 31T HARKES",
         "marca": "Harkes",
-        "precio": "$29,600.000",
+        "precio": "$29.600,00",
         "imagen": "https://lh3.googleusercontent.com/d/1I_eyy5gi6DsuxbMOUEaDPCcOmLSFKBLV=w300",
         "etiqueta": ""
       },
@@ -13793,15 +14345,15 @@
         "codigo": "12391-KRM-840-H",
         "descripcion": "EMPAQUE DE CULATIN CBF125 (PAQ X 10 UND) HARKES",
         "marca": "Harkes",
-        "precio": "$32,000.000",
-        "imagen": "https://lh3.googleusercontent.com/d/1o3uynaqi1bjt5QOUuZqlkRdD1YeZHH29=w300",
+        "precio": "$32.000,00",
+        "imagen": "https://lh3.googleusercontent.com/d/14xZhiI3FoU323k-qZJxJYopc0zSG1jkv=w300",
         "etiqueta": ""
       },
       {
         "codigo": "DM-2010-22-H",
         "descripcion": "FAROLA BOXER BM 100 HARKES",
         "marca": "Harkes",
-        "precio": "$41,200.000",
+        "precio": "$41.200,00",
         "imagen": "https://lh3.googleusercontent.com/d/1Q7SRXQOmkDih0g4-VUUCdt1-TPwEs-Dr=w300",
         "etiqueta": ""
       },
@@ -13809,7 +14361,7 @@
         "codigo": "JG-5710-14-H",
         "descripcion": "FILTRO DE ACEITE PULSAR 200 NS HARKES",
         "marca": "Harkes",
-        "precio": "$2,000.000",
+        "precio": "$2.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1BQ_kKRX7tKBTLzPy-4JIYMSY_YrwzQzo=w300",
         "etiqueta": ""
       },
@@ -13817,15 +14369,15 @@
         "codigo": "17211-KWS-900-H",
         "descripcion": "FILTRO DE AIRE CB110 HARKES",
         "marca": "Harkes",
-        "precio": "$4,600.000",
-        "imagen": "https://lh3.googleusercontent.com/d/1-08luds5k89RnsgeG1CFwz4lkaCWVMVy=w300",
+        "precio": "$4.600,00",
+        "imagen": "https://lh3.googleusercontent.com/d/1sgIDtBszE3NlZ1bcVM2_nIeTKHkaw9O2=w300",
         "etiqueta": ""
       },
       {
         "codigo": "13780-34J00-00-H",
         "descripcion": "FILTRO DE AIRE GIXXER 150 HARKES",
         "marca": "Harkes",
-        "precio": "$7,500.000",
+        "precio": "$7.500,00",
         "imagen": "https://lh3.googleusercontent.com/d/1RaIdgYOFaZ5zfUDpOTi5nRZu7OT8v0i0=w300",
         "etiqueta": ""
       },
@@ -13833,7 +14385,7 @@
         "codigo": "54B-E4450-00-H",
         "descripcion": "FILTRO DE AIRE SZR HARKES",
         "marca": "Harkes",
-        "precio": "$8,100.000",
+        "precio": "$8.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/14QbznZcGk53xAsXJcAm5ISk354kVM4R8=w300",
         "etiqueta": ""
       },
@@ -13841,7 +14393,7 @@
         "codigo": "DS-1610-77-H",
         "descripcion": "GATO LATERAL DISCOVER 100/125/135 HARKES",
         "marca": "Harkes",
-        "precio": "$9,400.000",
+        "precio": "$9.400,00",
         "imagen": "https://lh3.googleusercontent.com/d/1nEAPfllpbIt5pvOvrP-FsZcE0CjCqB7v=w300",
         "etiqueta": ""
       },
@@ -13849,7 +14401,7 @@
         "codigo": "50530-KST-940-H",
         "descripcion": "GATO LATERAL ECO DELUXE 100 HARKES",
         "marca": "Harkes",
-        "precio": "$9,000.000",
+        "precio": "$9.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1MdRAZXfdkOSD0861xhwoLlY2f_t78dzp=w300",
         "etiqueta": ""
       },
@@ -13857,7 +14409,7 @@
         "codigo": "JL-1132-01-H",
         "descripcion": "GATO LATERAL PULSAR 150/200NS HARKES",
         "marca": "Harkes",
-        "precio": "$30,000.000",
+        "precio": "$30.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/11UrSX7X4l_slkGqnu8bz0pr3ZQFBDcZZ=w300",
         "etiqueta": ""
       },
@@ -13865,23 +14417,15 @@
         "codigo": "JC-1610-17-H",
         "descripcion": "GATO LATERAL PULSAR 180 UG-200-220 HARKES",
         "marca": "Harkes",
-        "precio": "$9,900.000",
+        "precio": "$9.900,00",
         "imagen": "https://lh3.googleusercontent.com/d/1jDHCCcq7iiOdDU_2E7CTC_60PRuKq6dP=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "36-DZ00-09-H",
-        "descripcion": "GUARDA CADENA PLATINO 125 5S, PLATINO 100 SPORT HARKES",
-        "marca": "Harkes",
-        "precio": "$60,000.000",
-        "imagen": "https://lh3.googleusercontent.com/d/1FBKW2s8F4iARJBIk_2c0FRTIac7LM1gr=w300",
         "etiqueta": ""
       },
       {
         "codigo": "31-1010-05-H",
         "descripcion": "GUIAS DE VALVULA BOXER CT 100 HARKES",
         "marca": "Harkes",
-        "precio": "$5,100.000",
+        "precio": "$5.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/1B7YfeNq6iSPJ0Tl3o_XqGt-fTeu17TT1=w300",
         "etiqueta": ""
       },
@@ -13889,7 +14433,7 @@
         "codigo": "50301-KTR-KIT-H",
         "descripcion": "KIT CUNAS DIRECCION SUPERIOR CBF 150 HARKES",
         "marca": "Harkes",
-        "precio": "$13,500.000",
+        "precio": "$13.500,00",
         "imagen": "https://lh3.googleusercontent.com/d/19VxlTdDGjazQz_rRja8Xi4rxbLHFkKgP=w300",
         "etiqueta": ""
       },
@@ -13897,31 +14441,31 @@
         "codigo": "36-PF00-48-H",
         "descripcion": "KIT VALVULAS PLATINO 110 HARKES",
         "marca": "Harkes",
-        "precio": "$8,100.000",
+        "precio": "$8.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/1LwMebdubpj8um2seesdxWyxUCtEWybfB=w300",
         "etiqueta": ""
       },
       {
-        "codigo": "14711-KWB-600+6 1472-H",
+        "codigo": "14711-KWB-600+6 1472",
         "descripcion": "KIT VALVULAS CB110 HARKES",
         "marca": "Harkes",
-        "precio": "$7,200.000",
+        "precio": "$7.200,00",
         "imagen": "https://lh3.googleusercontent.com/d/1zudb2MVavZpl9WLjldEX41KfU1GR1pnH=w300",
         "etiqueta": ""
       },
       {
-        "codigo": "JE-5112-00-01-H",
+        "codigo": "JE-5112-00/01-H",
         "descripcion": "KIT VALVULAS DISCOVER 125 ST HARKES",
         "marca": "Harkes",
-        "precio": "$13,500.000",
+        "precio": "$13.500,00",
         "imagen": "https://lh3.googleusercontent.com/d/1Ji7mgpaPImwTaAksnzOUeF24m2kTnqmx=w300",
         "etiqueta": ""
       },
       {
-        "codigo": "21C-E2121-00-21C-E-H",
+        "codigo": "21C–E2121–00 /21C–E",
         "descripcion": "KIT VALVULAS FZ16 HARKES",
         "marca": "Harkes",
-        "precio": "$8,100.000",
+        "precio": "$8.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/1cDLHnjkRoHIwjaLw5wMF8HIke38h_KuR=w300",
         "etiqueta": ""
       },
@@ -13929,7 +14473,7 @@
         "codigo": "2GS-E2111+E2121-00-H",
         "descripcion": "KIT VALVULAS SZ RR HARKES",
         "marca": "Harkes",
-        "precio": "$8,100.000",
+        "precio": "$8.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/1DX1Pvf5cTBWNPlg8b15gsSNUB9NWBXFx=w300",
         "etiqueta": ""
       },
@@ -13937,7 +14481,7 @@
         "codigo": "53178-KYY-900-H",
         "descripcion": "MANIGUETA CLUTCH IZQUIERDA DREAM NEO HARKES",
         "marca": "Harkes",
-        "precio": "$6,000.000",
+        "precio": "$6.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1AqEtg1pdjWGfHJ9EmqiE8Au_-qzkUjUB=w300",
         "etiqueta": ""
       },
@@ -13945,7 +14489,7 @@
         "codigo": "DJ-1910-55-H",
         "descripcion": "MANIGUETA CLUTCH PULSAR 180 UG HARKES",
         "marca": "Harkes",
-        "precio": "$6,900.000",
+        "precio": "$6.900,00",
         "imagen": "https://lh3.googleusercontent.com/d/1Wk26U-8U5Dzf-h2OdU7_n01UcKeRpuZo=w300",
         "etiqueta": ""
       },
@@ -13953,7 +14497,7 @@
         "codigo": "53175-KYY-900-H",
         "descripcion": "MANIGUETA DE FRENO CB 125 NAVI HARKES",
         "marca": "Harkes",
-        "precio": "$6,700.000",
+        "precio": "$6.700,00",
         "imagen": "https://lh3.googleusercontent.com/d/1ld6tmn_lBzKzXKzN0H_M4_kqPyLHK2E3=w300",
         "etiqueta": ""
       },
@@ -13961,31 +14505,31 @@
         "codigo": "DJ-1910-57-H",
         "descripcion": "MANIGUETA DE FRENO DELANTERA PULSAR 180 HARKES",
         "marca": "Harkes",
-        "precio": "$6,900.000",
+        "precio": "$6.900,00",
         "imagen": "https://lh3.googleusercontent.com/d/1zQb7km1xo5zUs25elmoNx4Z0Se0IjQ4_=w300",
         "etiqueta": ""
       },
       {
-        "codigo": "53140KST940/53166KTC-H",
+        "codigo": "53140KST940/53166KTC",
         "descripcion": "MANILARES CON CARRETEL ACELERADOR ECO 100 DELUXE HARKES",
         "marca": "Harkes",
-        "precio": "$5,400.000",
+        "precio": "$5.400,00",
         "imagen": "https://lh3.googleusercontent.com/d/14SEY5yb3ew4Hkw4SVJfBFFrHYNA67QQS=w300",
         "etiqueta": ""
       },
       {
-        "codigo": "DD-1910-16-+-DD-1910-H",
+        "codigo": "DD-1910-16 + DD-1910",
         "descripcion": "MANILARES CON CARRETEL BOXER CT 100 HARKES",
         "marca": "Harkes",
-        "precio": "$5,100.000",
-        "imagen": "https://lh3.googleusercontent.com/d/1YZgr586H_iz0Gprjo4MJX_Wa1cr0f_Qs=w300",
+        "precio": "$5.100,00",
+        "imagen": "https://lh3.googleusercontent.com/d/1USof5ykEcBtL2DodMGZKBAt7N6VMNZJE=w300",
         "etiqueta": ""
       },
       {
         "codigo": "30-1611-57-H",
         "descripcion": "PASADOR GATO CENTRAL BOXER 100 HARKES",
         "marca": "Harkes",
-        "precio": "$3,100.000",
+        "precio": "$3.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/18ck8pKj2uH69N0iUIhRHtt7mSvwZWFVR=w300",
         "etiqueta": ""
       },
@@ -13993,7 +14537,7 @@
         "codigo": "50512-KTC-900S-H",
         "descripcion": "PASADOR GATO CENTRAL ECO 100 HERO HARKES",
         "marca": "Harkes",
-        "precio": "$3,100.000",
+        "precio": "$3.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/1cySqM-emb75HD-PYwspAk1rMZmWHpngS=w300",
         "etiqueta": ""
       },
@@ -14001,7 +14545,7 @@
         "codigo": "JA-6212-01-H",
         "descripcion": "PEDAL CRANK BOXER 150 DISCOVER 125 PLATINA 100 HARKES",
         "marca": "Harkes",
-        "precio": "$28,000.000",
+        "precio": "$28.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1ezzrZTKqDigwMg7Q5fE0JXWqMhFuem39=w300",
         "etiqueta": ""
       },
@@ -14009,7 +14553,7 @@
         "codigo": "DS-1012-06-H",
         "descripcion": "PEDAL CRANK DISCOVER 135 SPORT HARKES",
         "marca": "Harkes",
-        "precio": "$41,700.000",
+        "precio": "$41.700,00",
         "imagen": "https://lh3.googleusercontent.com/d/1NngbZA4Z5WGcrhkxsuvHyL44RolleW_G=w300",
         "etiqueta": ""
       },
@@ -14017,15 +14561,15 @@
         "codigo": "N8080990-H",
         "descripcion": "PEDAL DE CAMBIO TVS 100 SPORT HARKES",
         "marca": "Harkes",
-        "precio": "$11,200.000",
-        "imagen": "https://lh3.googleusercontent.com/d/147t0rtLudGw-cwjyJ6lcpaM6NnqOA2r1=w300",
+        "precio": "$11.200,00",
+        "imagen": "https://lh3.googleusercontent.com/d/1QDLJUNClfoKTL77fDFk3GacslaLD12G7=w300",
         "etiqueta": ""
       },
       {
         "codigo": "DK-1011-82-H",
         "descripcion": "PEDAL DE CAMBIOS COMPLETO PULSAR 180 UG HARKES",
         "marca": "Harkes",
-        "precio": "$23,700.000",
+        "precio": "$23.700,00",
         "imagen": "https://lh3.googleusercontent.com/d/1C1rvdaZtmc4AOR7iwocNwpZVeTJiXKuU=w300",
         "etiqueta": ""
       },
@@ -14033,7 +14577,7 @@
         "codigo": "90701-GF6-000-H",
         "descripcion": "PIN GUIA CILINDRO HONDA ECO DELUX (PAQ X 4 UND) HARKES",
         "marca": "Harkes",
-        "precio": "$3,000.000",
+        "precio": "$3.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1gLClyd5Wy9odLP_hf7n_U1k7ZEgbM5oy=w300",
         "etiqueta": ""
       },
@@ -14041,7 +14585,7 @@
         "codigo": "36-DZ00-08-H",
         "descripcion": "PIÑON VELOCIMETRO PLATINO 100 PLATINO 110 HARKES",
         "marca": "Harkes",
-        "precio": "$2,400.000",
+        "precio": "$2.400,00",
         "imagen": "https://lh3.googleusercontent.com/d/1HknNHdwO-bjtfvT9fuh_qVmoQH46r7Jx=w300",
         "etiqueta": ""
       },
@@ -14049,7 +14593,7 @@
         "codigo": "DF-2012-52-H",
         "descripcion": "PITO UNIVERSAL 12V HARKES",
         "marca": "Harkes",
-        "precio": "$9,000.000",
+        "precio": "$9.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1VyKpZgSIXPJ64BbPP6ermIk0GwEE8BLS=w300",
         "etiqueta": ""
       },
@@ -14057,15 +14601,15 @@
         "codigo": "JA-1312-05-H",
         "descripcion": "PORTA BANDAS TRASERO NEGRO PLATINO HARKES",
         "marca": "Harkes",
-        "precio": "$28,700.000",
+        "precio": "$28.700,00",
         "imagen": "https://lh3.googleusercontent.com/d/1N7jEJ5csp5r9e4cpnBDrfP67OOqrkIn5=w300",
         "etiqueta": ""
       },
       {
-        "codigo": "JB-5514-08-11",
+        "codigo": "JB-5514-08/11-H",
         "descripcion": "PORTA RESORTE DISCOVER ST HARKES",
         "marca": "Harkes",
-        "precio": "$16,000.000",
+        "precio": "$16.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1eVH4jEy4qbrET-EPvno60Ym2UuYpCSV2=w300",
         "etiqueta": ""
       },
@@ -14073,7 +14617,7 @@
         "codigo": "DU-1510-10-H",
         "descripcion": "PORTA SPROCKET BOXER CT HARKES",
         "marca": "Harkes",
-        "precio": "$28,700.000",
+        "precio": "$28.700,00",
         "imagen": "https://lh3.googleusercontent.com/d/1gdk49EPBv0k8vA8zAPnaFm387HQWMXhI=w300",
         "etiqueta": ""
       },
@@ -14081,15 +14625,15 @@
         "codigo": "PF-1312-39-H",
         "descripcion": "PORTA SPROCKET PLATINO 110, PLATINO 110 TRITEC HARKES",
         "marca": "Harkes",
-        "precio": "$29,600.000",
+        "precio": "$29.600,00",
         "imagen": "https://lh3.googleusercontent.com/d/1Z8-5LiMQ8TnyLb7483UjpqXIcjGifyRh=w300",
         "etiqueta": ""
       },
       {
-        "codigo": "DP-1011-07+JE-5414-0-H",
+        "codigo": "DP-1011-07+JE-5414-0",
         "descripcion": "PRENSA DE CLUTCH COMPLETA PULSAR 135 HARKES",
         "marca": "Harkes",
-        "precio": "$28,700.000",
+        "precio": "$28.700,00",
         "imagen": "https://lh3.googleusercontent.com/d/17aCtiDidlVkURk_1TNJQJ4RDXKbyAMcH=w300",
         "etiqueta": ""
       },
@@ -14097,23 +14641,23 @@
         "codigo": "DU-2010-62-H",
         "descripcion": "REGULADOR RECTIFICADOR BOXER 100 HARKES",
         "marca": "Harkes",
-        "precio": "$15,300.000",
+        "precio": "$15.300,00",
         "imagen": "https://lh3.googleusercontent.com/d/1y4lVBAloxXSjgOAe-NJ93_c9-cnDLhuU=w300",
         "etiqueta": ""
       },
       {
-        "codigo": "DJ-1611-26-27-H",
+        "codigo": "DJ-1611-26/27-H",
         "descripcion": "REPOSAPIES DELANTERO DISCOVER125 - PULSAR 180 HARKES",
         "marca": "Harkes",
-        "precio": "$10,100.000",
+        "precio": "$10.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/1I6JfXdvsL1kR-G3u6V_uMgYgSlgE7-Q9=w300",
         "etiqueta": ""
       },
       {
-        "codigo": "20P-F7431-41-00-H",
+        "codigo": "20P-F7431/41-00-H",
         "descripcion": "REPOSAPIES TRASERO FZ16 HARKES",
         "marca": "Harkes",
-        "precio": "$16,100.000",
+        "precio": "$16.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/14c7uDx-7fj_oGbosRwc_yNuAd4zZhtX5=w300",
         "etiqueta": ""
       },
@@ -14121,7 +14665,7 @@
         "codigo": "DK-1810-19-H",
         "descripcion": "RETENEDOR BARRAS PULSAR 180 (PAQ X 5 UND) HARKES",
         "marca": "Harkes",
-        "precio": "$11,000.000",
+        "precio": "$11.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1UUBj62fMqeEV8KV4iayb9z5PRZU1zeFV=w300",
         "etiqueta": ""
       },
@@ -14129,7 +14673,7 @@
         "codigo": "39-1080-19-H",
         "descripcion": "RETENEDOR EJE DE SALIDA BOXER CT 100 (PAQ X 10 UND) HARKES",
         "marca": "Harkes",
-        "precio": "$10,000.000",
+        "precio": "$10.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1OEVAiGmBNCuqo6buPXjmh2edv-RdrmO1=w300",
         "etiqueta": ""
       },
@@ -14137,7 +14681,7 @@
         "codigo": "DU-1610-98-H",
         "descripcion": "SOPORTE GUARDA BARRO BOXER CT 100 HARKES",
         "marca": "Harkes",
-        "precio": "$12,600.000",
+        "precio": "$12.600,00",
         "imagen": "https://lh3.googleusercontent.com/d/1jd9pPqiIV0_7rszVjlOSuTJzme5jViMX=w300",
         "etiqueta": ""
       },
@@ -14145,7 +14689,7 @@
         "codigo": "DJ-1910-54-H",
         "descripcion": "SOPORTE MANIGUETA IZQUIERDO PULSAR HARKES",
         "marca": "Harkes",
-        "precio": "$5,700.000",
+        "precio": "$5.700,00",
         "imagen": "https://lh3.googleusercontent.com/d/1iaDjmYJkSxFm89zXfoy6xI2MrPRbCf2w=w300",
         "etiqueta": ""
       },
@@ -14153,7 +14697,7 @@
         "codigo": "N8320060-H",
         "descripcion": "SOPORTE REPOSAPIE DELANTERO TVS HARKES",
         "marca": "Harkes",
-        "precio": "$28,700.000",
+        "precio": "$28.700,00",
         "imagen": "https://lh3.googleusercontent.com/d/1VgPRvC-q5iWS7bl412BLpruwBd0vU1O6=w300",
         "etiqueta": ""
       },
@@ -14161,7 +14705,7 @@
         "codigo": "DU-2010-66 T-H",
         "descripcion": "STOP COMPLETO BOXER CT 100 HARKES",
         "marca": "Harkes",
-        "precio": "$12,600.000",
+        "precio": "$12.600,00",
         "imagen": "https://lh3.googleusercontent.com/d/1CQpjsh6Q5u7oa-D-c0mG0aAkMGpISXgn=w300",
         "etiqueta": ""
       },
@@ -14169,7 +14713,7 @@
         "codigo": "33701-KWS-901-H",
         "descripcion": "STOP COMPLETO CB110 HARKES",
         "marca": "Harkes",
-        "precio": "$17,100.000",
+        "precio": "$17.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/1IzqecsaFw7nlIbP7YUHoZYLAbCAVMWpt=w300",
         "etiqueta": ""
       },
@@ -14177,7 +14721,7 @@
         "codigo": "33701-KST-941-H",
         "descripcion": "STOP COMPLETO ECO DELUXE HARKES",
         "marca": "Harkes",
-        "precio": "$16,100.000",
+        "precio": "$16.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/1QzaCw13ZlWIoKayhMkfgt72ihN2psKnA=w300",
         "etiqueta": ""
       },
@@ -14185,7 +14729,7 @@
         "codigo": "3370A-KVH-901-H",
         "descripcion": "STOP COMPLETO NXG SPLENDOR HARKES",
         "marca": "Harkes",
-        "precio": "$21,500.000",
+        "precio": "$21.500,00",
         "imagen": "https://lh3.googleusercontent.com/d/1vBYpHLSooLcZhs0wOgTqKJeJw7seF_Ba=w300",
         "etiqueta": ""
       },
@@ -14193,7 +14737,7 @@
         "codigo": "33701-K23-901-H",
         "descripcion": "STOP DREAM NEO HARKES",
         "marca": "Harkes",
-        "precio": "$23,300.000",
+        "precio": "$23.300,00",
         "imagen": "https://lh3.googleusercontent.com/d/1X_4G0OF7uiTywTBA0eJOa2_p4CrwfYjq=w300",
         "etiqueta": ""
       },
@@ -14201,7 +14745,7 @@
         "codigo": "35100-KWS-901-H",
         "descripcion": "SWITCH ENCENDIDO CB 110 HARKES",
         "marca": "Harkes",
-        "precio": "$24,200.000",
+        "precio": "$24.200,00",
         "imagen": "https://lh3.googleusercontent.com/d/1vENu7L3dfTHyX5kXP5XdDRVzT_lIijHq=w300",
         "etiqueta": ""
       },
@@ -14209,7 +14753,7 @@
         "codigo": "N8160490-H",
         "descripcion": "SWITCH ENCENDIDO TVS 100 HARKES",
         "marca": "Harkes",
-        "precio": "$23,300.000",
+        "precio": "$23.300,00",
         "imagen": "https://lh3.googleusercontent.com/d/1ZJiE7xb85qGWVTqHN2SZA6BN7geFy-D3=w300",
         "etiqueta": ""
       },
@@ -14217,7 +14761,7 @@
         "codigo": "31-2010-79-H",
         "descripcion": "SWITCH TROMPO STOP PULSAR 180 HARKES",
         "marca": "Harkes",
-        "precio": "$3,100.000",
+        "precio": "$3.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/13h0Nw4fZOatBGvhYH-aidw2qYEQL6McD=w300",
         "etiqueta": ""
       },
@@ -14225,7 +14769,7 @@
         "codigo": "36-3110-28-H",
         "descripcion": "VALVULAS KIT BOXER CT 100 HARKES",
         "marca": "Harkes",
-        "precio": "$5,800.000",
+        "precio": "$5.800,00",
         "imagen": "https://lh3.googleusercontent.com/d/1VmMu_0DCs0fysWo7XGISdf4GqI7GTw9y=w300",
         "etiqueta": ""
       },
@@ -14233,7 +14777,7 @@
         "codigo": "JD-5112-GV-H",
         "descripcion": "VALVULAS PULSAR 135(ADMISION Y ESCAPE) HARKES",
         "marca": "Harkes",
-        "precio": "$24,600.000",
+        "precio": "$24.600,00",
         "imagen": "https://lh3.googleusercontent.com/d/1rVslk8OS7arLPZbMOgBDRNmK3lzDzfLM=w300",
         "etiqueta": ""
       },
@@ -14241,7 +14785,7 @@
         "codigo": "43451-KCC-600-H",
         "descripcion": "VARILLA DE FRENO ECO DELUXE HARKES",
         "marca": "Kcc",
-        "precio": "$4,400.000",
+        "precio": "$4.400,00",
         "imagen": "https://lh3.googleusercontent.com/d/1ADrr3fJiTiFScHwcPM-3xBM-ugyPvaJ8=w300",
         "etiqueta": ""
       },
@@ -14249,23 +14793,15 @@
         "codigo": "DP-1910-02-H",
         "descripcion": "VARILLA DE FRENO PLATIN0 100 HARKES",
         "marca": "Harkes",
-        "precio": "$5,100.000",
+        "precio": "$5.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/1etopx7z6SP6tBHXtPchh1gEPR07vD-Jw=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "JN-1810-01-H",
-        "descripcion": "VISERA CARENAJE DISCOVER 100 -125 HARKES",
-        "marca": "Harkes",
-        "precio": "$11,200.000",
-        "imagen": "https://lh3.googleusercontent.com/d/1e1J8EF-0rSadLVwUTrpRvvMpHQilOvb-=w300",
         "etiqueta": ""
       },
       {
         "codigo": "DJ-1810-33-H",
         "descripcion": "VISERA CARENAJE PULSAR 180 G HARKES",
         "marca": "Harkes",
-        "precio": "$10,800.000",
+        "precio": "$10.800,00",
         "imagen": "https://lh3.googleusercontent.com/d/1hIx6HXctUj-MKEktN6gU5Ul4ECbtzU7K=w300",
         "etiqueta": ""
       }
@@ -14325,14 +14861,6 @@
         "marca": "Panther",
         "precio": "$91,000.00",
         "imagen": "https://lh3.googleusercontent.com/d/1Zx2rXjuX8b1EGguImA49uqR08X_heZn4=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "GEO076",
-        "descripcion": "LLANTA PANTHER 110/80-14 TL PISTERA",
-        "marca": "Panther",
-        "precio": "$91,000.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1ZBDvF0PB33feuyh76-gf-y0Kx-F2ewlr=w300",
         "etiqueta": ""
       },
       {
@@ -14509,22 +15037,6 @@
         "marca": "Panther",
         "precio": "$100,000.00",
         "imagen": "https://lh3.googleusercontent.com/d/16m6RRUa6kI70HUusRSQFap-vmpECjslf=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "GEO045",
-        "descripcion": "LLANTA PANTHER 130/70-17 TL PISTERA",
-        "marca": "Panther",
-        "precio": "$112,500.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1U_HNVy7tPh8LSS1vgzLPYTaDg9k1G36e=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "GEO100",
-        "descripcion": "LLANTA PANTHER 130/70-17 TL SPORT",
-        "marca": "Panther",
-        "precio": "$116,000.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1_VfUPHixzTgxpoS-2pw23jXQV242jyRg=w300",
         "etiqueta": ""
       },
       {
@@ -14949,23 +15461,15 @@
         "codigo": "21CE21700000",
         "descripcion": "ARBOL DE LEVA FZ16 ORIGINAL YAMAHA",
         "marca": "Yamaha",
-        "precio": "$67,100.00",
+        "precio": "$67.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/13pQCDKeBmXR-8J0adq1AsJuimlN69TY1=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "B44WE2170000",
-        "descripcion": "ARBOL DE LEVAS YCZ 110 ORIGINAL YAMAHA",
-        "marca": "Yamaha",
-        "precio": "$42,600.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1qrI56S899-rzjUmdMQeaMBpy0xaceE9c=w300",
         "etiqueta": ""
       },
       {
         "codigo": "21CE21510000",
         "descripcion": "BALANCIN VALVULA FZ16 ORIGINAL YAMAHA",
         "marca": "Yamaha",
-        "precio": "$23,100.00",
+        "precio": "$23.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/1H1DejkL7mUBp5PMcDIp2xXPaSqR8I-AU=w300",
         "etiqueta": ""
       },
@@ -14973,39 +15477,23 @@
         "codigo": "1GCF530K0000",
         "descripcion": "BANDA DE FRENO FZ16 ORIGINAL YAMAHA",
         "marca": "Yamaha",
-        "precio": "$20,000.00",
+        "precio": "$20.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1qtq3wEhUjotyf1gRCFIEBa7YrINlFR-X=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "21CF63350400",
-        "descripcion": "CABLE CLUTCH FZ16 ORIGINAL YAMAHA",
-        "marca": "Yamaha",
-        "precio": "$17,000.00",
-        "imagen": "https://lh3.googleusercontent.com/d/17nioWMvUeA_MMx_moIKRR0MHezZumO_9=w300",
         "etiqueta": ""
       },
       {
         "codigo": "B44F63352000",
         "descripcion": "CABLE CLUTCH YCZ 110 ORIGINAL YAMAHA",
         "marca": "Yamaha",
-        "precio": "$10,300.00",
+        "precio": "$10.300,00",
         "imagen": "https://lh3.googleusercontent.com/d/1lCyOPom0OOWfJS3caETZ8UbqccprUKfx=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "21C145450000",
-        "descripcion": "DIAFRAGMA DE CARBURADOR FZ 16 Y FAZER ORIGINAL YAMAHA",
-        "marca": "Yamaha",
-        "precio": "$74,900.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1obzkSUPCspQrJH0v7UL-twR2F2Xt4Ov0=w300",
         "etiqueta": ""
       },
       {
         "codigo": "21CE13511000",
         "descripcion": "EMPAQUE CILINDRO FZ16 ORIGINAL YAMAHA",
         "marca": "Yamaha",
-        "precio": "$6,300.00",
+        "precio": "$6.300,00",
         "imagen": "https://lh3.googleusercontent.com/d/1h08p4mzX74oIMdyLeCH7R47oFor4zryi=w300",
         "etiqueta": ""
       },
@@ -15013,7 +15501,7 @@
         "codigo": "21CE46130000",
         "descripcion": "EMPAQUE EXHOSTO FZ16 ORIGINAL YAMAHA",
         "marca": "Yamaha",
-        "precio": "$2,600.00",
+        "precio": "$2.600,00",
         "imagen": "https://lh3.googleusercontent.com/d/1BMC_W6CvbQR0mrGqaWsFU3dCHRnwqICN=w300",
         "etiqueta": ""
       },
@@ -15021,7 +15509,7 @@
         "codigo": "54BE54610000",
         "descripcion": "EMPAQUE TAPA CLUTCH FZ16/FZ15/SZ16R/SZ15RR ORIGINAL YAMAHA",
         "marca": "Yamaha",
-        "precio": "$6,300.00",
+        "precio": "$6.300,00",
         "imagen": "https://lh3.googleusercontent.com/d/1orfXnS2uBTybXNlUfpD3hF8OULjCVzU2=w300",
         "etiqueta": ""
       },
@@ -15029,7 +15517,7 @@
         "codigo": "21CE119300",
         "descripcion": "EMPAQUE TAPA CULATIN FZ16 ORIGINAL YAMAHA",
         "marca": "Yamaha",
-        "precio": "$5,500.00",
+        "precio": "$5.500,00",
         "imagen": "https://lh3.googleusercontent.com/d/1lod1KxirnUk15ZXMWsUF4TiB_2h-z7Eb=w300",
         "etiqueta": ""
       },
@@ -15037,7 +15525,7 @@
         "codigo": "B44F62900100",
         "descripcion": "ESPEJO DERECHO YCZ 110 ORIGINAL YAMAHA",
         "marca": "Yamaha",
-        "precio": "$15,500.00",
+        "precio": "$15.500,00",
         "imagen": "https://lh3.googleusercontent.com/d/1Cf4a-nh3ecA0vUGH0nAWMo0PvB6Usf99=w300",
         "etiqueta": ""
       },
@@ -15045,7 +15533,7 @@
         "codigo": "B44F62800100",
         "descripcion": "ESPEJO IZQUIERDO YCZ 110 ORIGINAL YAMAHA",
         "marca": "Yamaha",
-        "precio": "$15,500.00",
+        "precio": "$15.500,00",
         "imagen": "https://lh3.googleusercontent.com/d/19qG86jRp01nLvozSoCAOT3c_C9A6kfZo=w300",
         "etiqueta": ""
       },
@@ -15053,47 +15541,15 @@
         "codigo": "21CE44500000",
         "descripcion": "FILTRO DE AIRE FZ16 ORIGINAL YAMAHA",
         "marca": "Yamaha",
-        "precio": "$22,600.00",
+        "precio": "$22.600,00",
         "imagen": "https://lh3.googleusercontent.com/d/1XcrTAj5adLi0tcXCzguzfI5pl9USVYwn=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "21CE22310000",
-        "descripcion": "GUIA CADENILLA 1 FZ16 ORIGINAL YAMAHA",
-        "marca": "Yamaha",
-        "precio": "$5,500.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1fgM2f4gDrGuOs_G7omG2bpAkNyUYfUVM=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "21CE22410000",
-        "descripcion": "GUIA CADENILLA 2 FZ16 ORIGINAL YAMAHA",
-        "marca": "Yamaha",
-        "precio": "$6,500.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1URVBQGF1ZI_aA7Vq7TwmkTPg7DCIPrLx=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "21CWE6606010",
-        "descripcion": "KIT DE ARRASTRE FZ16 ORIGINAL YAMAHA",
-        "marca": "Yamaha",
-        "precio": "$119,400.00",
-        "imagen": "https://lh3.googleusercontent.com/d/14TUTpY3X7m8ad0uURkUbpKfIEFhEMKWA=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "21CF61110100",
-        "descripcion": "MANUBRIO FZ16 Y FZ 2.0 Y FAZER ORIGINAL YAMAHA",
-        "marca": "Yamaha",
-        "precio": "$30,500.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1fN0FL92f-edC6fQlBuYSEeZeb7yH7rJs=w300",
         "etiqueta": ""
       },
       {
         "codigo": "1PMF53660000",
         "descripcion": "PORTA SPROCKET SZ R Y SZ RR ORIGINALYAMAHA",
         "marca": "Yamaha",
-        "precio": "$24,200.00",
+        "precio": "$24.200,00",
         "imagen": "https://lh3.googleusercontent.com/d/1Dua0recSWu14GGAt9hg9zJ29seV4XijY=w300",
         "etiqueta": ""
       },
@@ -15101,7 +15557,7 @@
         "codigo": "54BF31451000",
         "descripcion": "RETEN SUSPENSION SZ16R/SZ15RR ORIGINAL YAMAHA",
         "marca": "Yamaha",
-        "precio": "$14,200.00",
+        "precio": "$14.200,00",
         "imagen": "https://lh3.googleusercontent.com/d/1HmMVYwNlkxEnhoR-Zqa5xYNzu4miCG7f=w300",
         "etiqueta": ""
       },
@@ -15109,7 +15565,7 @@
         "codigo": "1GCE21190000",
         "descripcion": "SELLOS DE VALVULA YCZ 110 ORIGINAL YAMAHA",
         "marca": "Yamaha",
-        "precio": "$4,500.00",
+        "precio": "$4.500,00",
         "imagen": "https://lh3.googleusercontent.com/d/1rGd76gBiawWViUrcscnwQRMmsuy8g3ep=w300",
         "etiqueta": ""
       },
@@ -15117,41 +15573,25 @@
         "codigo": "21CE211900",
         "descripcion": "SELLOS DE VALVULA FZ16 (PAR) ORIGINAL YAMAHA",
         "marca": "Yamaha",
-        "precio": "$6,200.00",
+        "precio": "$6.200,00",
         "imagen": "https://lh3.googleusercontent.com/d/1W4Vek6C63KOQRrQFKmyrWXBWiGuSnchO=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "21CE22100200",
-        "descripcion": "TENSOR CADENILLA FZ16 ORIGINAL YAMAHA",
-        "marca": "Yamaha",
-        "precio": "$13,000.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1UTcegNM4AglwugN9brk-PYLITvjlj0Nb=w300",
         "etiqueta": ""
       },
       {
         "codigo": "B44E22100000",
         "descripcion": "TENSOR CADENILLA YCZ 110 ORIGINAL YAMAHA",
         "marca": "Yamaha",
-        "precio": "$11,100.00",
+        "precio": "$11.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/1j1iGSjwFi2-U6NjfR74zz-mmh-SLqWR6=w300",
         "etiqueta": ""
       }
     ],
     "TVS": [
       {
-        "codigo": "M7091000",
-        "descripcion": "AMORTIGUADOR TRASERO TVS RTR 200 ORIGINAL TVS",
-        "marca": "Tvs",
-        "precio": "$425,700.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1-IxDs3i9fibn4U6cC5Vbj7-Yqvm_ZPwG=w300",
-        "etiqueta": ""
-      },
-      {
         "codigo": "M7010800",
         "descripcion": "ARBOL DE LEVAS RTR180/RTR160 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$102,800.00",
+        "precio": "$102.800,00",
         "imagen": "https://lh3.googleusercontent.com/d/1x_bV7QAWAYrkVdogj60ZggZbBD1IM-aP=w300",
         "etiqueta": ""
       },
@@ -15159,7 +15599,7 @@
         "codigo": "N8010480",
         "descripcion": "ARBOL DE LEVAS TVS 100 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$91,000.00",
+        "precio": "$91.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1QZB4onEgdyHygrnnxDuRfAD_jgwxmJgz=w300",
         "etiqueta": ""
       },
@@ -15167,7 +15607,7 @@
         "codigo": "N9010370",
         "descripcion": "BALANCÍN ADMISIÓN RTR 160 4V-200 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$50,700.00",
+        "precio": "$50.700,00",
         "imagen": "https://lh3.googleusercontent.com/d/1xpJZ7TtwjwhJp4PLDqYR14iuT-S-p8VM=w300",
         "etiqueta": ""
       },
@@ -15175,7 +15615,7 @@
         "codigo": "R1011000",
         "descripcion": "BALANCÍN ESCAPE RTR 160 - 180 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$40,600.00",
+        "precio": "$40.600,00",
         "imagen": "https://lh3.googleusercontent.com/d/1slzlJ1HZwExcJgEGyQVJ4wjfepsns5H_=w300",
         "etiqueta": ""
       },
@@ -15183,7 +15623,7 @@
         "codigo": "N9010390",
         "descripcion": "BALANCÍN ESCAPE RTR 160 4V-200 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$50,700.00",
+        "precio": "$50.700,00",
         "imagen": "https://lh3.googleusercontent.com/d/1j8tWoSlmopCWdhITQa3yIV9FhJWTqS_k=w300",
         "etiqueta": ""
       },
@@ -15191,7 +15631,7 @@
         "codigo": "3171090",
         "descripcion": "BANDAS SPORT 100 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$10,900.00",
+        "precio": "$10.900,00",
         "imagen": "https://lh3.googleusercontent.com/d/1IcPCzmRl0IUOhKjWG3xTkqt2MnLigGST=w300",
         "etiqueta": ""
       },
@@ -15199,7 +15639,7 @@
         "codigo": "N9080240",
         "descripcion": "BOMBA DE ACEITE RTR180/RTR160 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$38,600.00",
+        "precio": "$38.600,00",
         "imagen": "https://lh3.googleusercontent.com/d/1GIIU3v_7B-7PZWGR7JNOIO_EK5363njt=w300",
         "etiqueta": ""
       },
@@ -15207,7 +15647,7 @@
         "codigo": "N4080280",
         "descripcion": "BOMBA DE ACEITE TVS 100 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$31,200.00",
+        "precio": "$31.200,00",
         "imagen": "https://lh3.googleusercontent.com/d/1vNB3sYfvEmGftoQ5v_KrapxbyJYmwB4W=w300",
         "etiqueta": ""
       },
@@ -15215,7 +15655,7 @@
         "codigo": "N9112070",
         "descripcion": "BOMBA DE FRENO TRASERO RTR 160-180-200 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$104,800.00",
+        "precio": "$104.800,00",
         "imagen": "https://lh3.googleusercontent.com/d/17IUo6Km0PhAroVmh4uOPfHn9w69KpONy=w300",
         "etiqueta": ""
       },
@@ -15223,7 +15663,7 @@
         "codigo": "N9170340",
         "descripcion": "CABLE ACELERADOR APACHE 160 4V ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$16,000.00",
+        "precio": "$16.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1OxRK3JA9-36B3SKLvhWVh3Gb8ZJZx-Y8=w300",
         "etiqueta": ""
       },
@@ -15231,7 +15671,7 @@
         "codigo": "N9170230",
         "descripcion": "CABLE ACELERADOR RTR180/RTR160 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$17,300.00",
+        "precio": "$17.300,00",
         "imagen": "https://lh3.googleusercontent.com/d/1OqC-UxccYCTbncVQC-8sOLshknGyQLEJ=w300",
         "etiqueta": ""
       },
@@ -15239,7 +15679,7 @@
         "codigo": "N9170350",
         "descripcion": "CABLE ACELERADOR RTR200 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$18,000.00",
+        "precio": "$18.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1yCW5Zte5JSrKWlVm216gr7jweH5Qtb3B=w300",
         "etiqueta": ""
       },
@@ -15247,7 +15687,7 @@
         "codigo": "N8170050",
         "descripcion": "CABLE ACELERADOR TVS 100 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$11,900.00",
+        "precio": "$11.900,00",
         "imagen": "https://lh3.googleusercontent.com/d/18rO1iU1mNf1oMuYX9ANicKHBN09w3YSs=w300",
         "etiqueta": ""
       },
@@ -15255,7 +15695,7 @@
         "codigo": "N9070280",
         "descripcion": "CABLE CLUTCH APACHE 160 4V ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$17,300.00",
+        "precio": "$17.300,00",
         "imagen": "https://lh3.googleusercontent.com/d/1cU4Go1M5FVe17W63QOJuGqic22C-Fn7P=w300",
         "etiqueta": ""
       },
@@ -15263,23 +15703,15 @@
         "codigo": "N9070260",
         "descripcion": "CABLE CLUTCH RTR200 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$22,000.00",
+        "precio": "$22.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1MrtwkOCuigZ51VihJIVU05YWYY21ObRY=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "N9170250",
-        "descripcion": "CABLE CLUTCH RTR180/RTR160 ORIGIINAL TVS",
-        "marca": "Tvs",
-        "precio": "$13,900.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1DcGBcLMXhjftiSn-Rl99eZVHswKMwUld=w300",
         "etiqueta": ""
       },
       {
         "codigo": "N8170190",
         "descripcion": "CABLE CLUTCH TVS 100 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$13,900.00",
+        "precio": "$13.900,00",
         "imagen": "https://lh3.googleusercontent.com/d/1psqnvlYfJDZQucSmKjgVMLS6ggod_3kO=w300",
         "etiqueta": ""
       },
@@ -15287,23 +15719,15 @@
         "codigo": "N5170020",
         "descripcion": "CABLE DE FRENO TVS 100 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$12,900.00",
+        "precio": "$12.900,00",
         "imagen": "https://lh3.googleusercontent.com/d/1CXi0jd_0J5nxGikPyiPNnXoxYv-LGwY6=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "N5010790",
-        "descripcion": "CADENILLA 88L TVS 100 ORIGINAL TVS",
-        "marca": "Tvs",
-        "precio": "$12,600.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1jTu01k8CprANlOiXNTpgINYuB15NkBZv=w300",
         "etiqueta": ""
       },
       {
         "codigo": "N9011570",
         "descripcion": "CADENILLA DISTRIBUCION RTR200 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$48,100.00",
+        "precio": "$48.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/1uEOPsmVsLE4hKICH1w828aM-52rCovQ3=w300",
         "etiqueta": ""
       },
@@ -15311,7 +15735,7 @@
         "codigo": "M1010200",
         "descripcion": "CADENILLA DISTRIBUCION RTR180/RTR160 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$41,600.00",
+        "precio": "$41.600,00",
         "imagen": "https://lh3.googleusercontent.com/d/1iOz6R6fq2Hx0Tud4tC6rBpem0HFgGyVe=w300",
         "etiqueta": ""
       },
@@ -15319,7 +15743,7 @@
         "codigo": "N9060280",
         "descripcion": "CAPUCHÓN BUJÍA RTR 160-180 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$11,200.00",
+        "precio": "$11.200,00",
         "imagen": "https://lh3.googleusercontent.com/d/1NVVBhpqAgM2ZSqVZobr9dzRNbuBHylTE=w300",
         "etiqueta": ""
       },
@@ -15327,7 +15751,7 @@
         "codigo": "N8060170",
         "descripcion": "CAPUCHON BUJIA TVS 100 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$8,500.00",
+        "precio": "$8.500,00",
         "imagen": "https://lh3.googleusercontent.com/d/1iK3clRyq82ohcEfB_XuV79RxeaiY3WX-=w300",
         "etiqueta": ""
       },
@@ -15335,23 +15759,15 @@
         "codigo": "1181150",
         "descripcion": "CAUCHOS DE CAMPANA RTR200/RTR180/RTR160 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$16,000.00",
+        "precio": "$16.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1ue84qXBIEaJUgBeZdWBd6qGcDBShcdY0=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "M7080840",
-        "descripcion": "CORONA CLUTCH RTR 160-180 ORIGINAL TVS",
-        "marca": "Tvs",
-        "precio": "$221,300.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1ny2Zk6N-04Pe8_vYWT2a337ogfsrgfV_=w300",
         "etiqueta": ""
       },
       {
         "codigo": "N9325190",
         "descripcion": "CUNAS DIRECCIÓN RTR 160-180-200 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$43,000.00",
+        "precio": "$43.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/131ep7CJftbHKhM9-chVp2kv2CoY9X3bf=w300",
         "etiqueta": ""
       },
@@ -15359,7 +15775,7 @@
         "codigo": "M7081790",
         "descripcion": "EJE DE CAMBIOS COMPLETO RTR 160-180-200 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$41,300.00",
+        "precio": "$41.300,00",
         "imagen": "https://lh3.googleusercontent.com/d/1ViS2ZHaKcz4ebJBMkZxI-odPUPZUTf-z=w300",
         "etiqueta": ""
       },
@@ -15367,7 +15783,7 @@
         "codigo": "N8010920",
         "descripcion": "EMPAQUE CILINDRO TVS 100 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$3,100.00",
+        "precio": "$3.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/19WQEONrpyNQxqB6X6kDoQqMObgpVQ1pG=w300",
         "etiqueta": ""
       },
@@ -15375,7 +15791,7 @@
         "codigo": "N8010290",
         "descripcion": "EMPAQUE CULATA TVS 100 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$21,700.00",
+        "precio": "$21.700,00",
         "imagen": "https://lh3.googleusercontent.com/d/1j6jI6yEAYg1In6XsCkWycvNGaEQNFXAF=w300",
         "etiqueta": ""
       },
@@ -15383,7 +15799,7 @@
         "codigo": "M1080330",
         "descripcion": "EMPAQUE TAPA CLUTCH RTR180/RTR160 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$7,600.00",
+        "precio": "$7.600,00",
         "imagen": "https://lh3.googleusercontent.com/d/1GwvLDxgPggATGw8LMOMypB_1HjYMbOUv=w300",
         "etiqueta": ""
       },
@@ -15391,7 +15807,7 @@
         "codigo": "N8030330",
         "descripcion": "EMPAQUE TAPA CLUTCH TVS 100 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$7,200.00",
+        "precio": "$7.200,00",
         "imagen": "https://lh3.googleusercontent.com/d/1Um8YzYPBW0rKibjaEMNNeU4MPuLbGmqv=w300",
         "etiqueta": ""
       },
@@ -15399,7 +15815,7 @@
         "codigo": "M1080320",
         "descripcion": "EMPAQUE TAPA VOLANTE RTR180/RTR160 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$5,900.00",
+        "precio": "$5.900,00",
         "imagen": "https://lh3.googleusercontent.com/d/1Ln7JAuV1m5NEVIOhMQIBNLpTemvbFavk=w300",
         "etiqueta": ""
       },
@@ -15407,23 +15823,15 @@
         "codigo": "N8030410",
         "descripcion": "EMPAQUE TAPA VOLANTE TVS 100 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$3,800.00",
+        "precio": "$3.800,00",
         "imagen": "https://lh3.googleusercontent.com/d/1VR_oNpfNa7kPNSPdKHjJbo7bNRXVeKYk=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "M1080540",
-        "descripcion": "FILTRO DE ACEITE RTR180/RTR160 ORIGINAL TVS",
-        "marca": "Tvs",
-        "precio": "$3,400.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1pztNJS4ZyjEYFJ8w70GU6mazhvzd_AV6=w300",
         "etiqueta": ""
       },
       {
         "codigo": "N6040620",
         "descripcion": "FILTRO DE AIRE RAIDER 125 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$11,900.00",
+        "precio": "$11.900,00",
         "imagen": "https://lh3.googleusercontent.com/d/1hA3lJjtWbfX0lfa85I3KEtKa-7gGX8Ky=w300",
         "etiqueta": ""
       },
@@ -15431,7 +15839,7 @@
         "codigo": "M1040700",
         "descripcion": "FILTRO DE AIRE RTR180/RTR160 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$13,900.00",
+        "precio": "$13.900,00",
         "imagen": "https://lh3.googleusercontent.com/d/10zvn46a_YIuEO9_-qfV1jW0avTGFYtPt=w300",
         "etiqueta": ""
       },
@@ -15439,7 +15847,7 @@
         "codigo": "N9041910",
         "descripcion": "FILTRO DE AIRE RTR200 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$19,400.00",
+        "precio": "$19.400,00",
         "imagen": "https://lh3.googleusercontent.com/d/1I4XslEd7T7hWJ9sq7VDpxxPSv905Y8LL=w300",
         "etiqueta": ""
       },
@@ -15447,7 +15855,7 @@
         "codigo": "N3040750",
         "descripcion": "FILTRO DE AIRE TVS 100 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$15,300.00",
+        "precio": "$15.300,00",
         "imagen": "https://lh3.googleusercontent.com/d/1FdQczxMTLxVIOzwhhVrdOX3cTlhwhy5X=w300",
         "etiqueta": ""
       },
@@ -15455,7 +15863,7 @@
         "codigo": "NF040370",
         "descripcion": "FILTRO DE AIRE TVS APACHE 160 FI/200 FI ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$21,100.00",
+        "precio": "$21.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/1Zr0U4-b0nbTIV3LhZfHPshzCpKsyCGRE=w300",
         "etiqueta": ""
       },
@@ -15463,7 +15871,7 @@
         "codigo": "N9111890",
         "descripcion": "FRENO DISCO DELANTERO RTR 160-180-200 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$109,800.00",
+        "precio": "$109.800,00",
         "imagen": "https://lh3.googleusercontent.com/d/1-v8DPobuPutBTwOvM2ASvPZPntGmbMGM=w300",
         "etiqueta": ""
       },
@@ -15471,7 +15879,7 @@
         "codigo": "N8010320",
         "descripcion": "GUIA DE CADENILLA SPORT 100 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$9,900.00",
+        "precio": "$9.900,00",
         "imagen": "https://lh3.googleusercontent.com/d/1VIyljOWk5XKfhK7XsV1DE6MgibZLklGB=w300",
         "etiqueta": ""
       },
@@ -15479,7 +15887,7 @@
         "codigo": "N9011600",
         "descripcion": "GUIA TENSOR DE CADENILLA RTR200 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$16,300.00",
+        "precio": "$16.300,00",
         "imagen": "https://lh3.googleusercontent.com/d/1zL5AYfilX4hHHeL2xKpjCnMT3Awp7e2q=w300",
         "etiqueta": ""
       },
@@ -15487,7 +15895,7 @@
         "codigo": "M1010250",
         "descripcion": "GUIAS CADENILLA RTR180/RTR160 TVS 180 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$18,600.00",
+        "precio": "$18.600,00",
         "imagen": "https://lh3.googleusercontent.com/d/1HUSI7bTI4pIxEv6Ngk7Sm_l43hmskw0_=w300",
         "etiqueta": ""
       },
@@ -15495,7 +15903,7 @@
         "codigo": "N8011000",
         "descripcion": "KIT BALANCINES TVS 100 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$31,200.00",
+        "precio": "$31.200,00",
         "imagen": "https://lh3.googleusercontent.com/d/1IUTjdBX6vKfqbJp2z3M0CW6R7lXobih9=w300",
         "etiqueta": ""
       },
@@ -15503,7 +15911,7 @@
         "codigo": "NF321160",
         "descripcion": "KIT CILINDRO RTR200 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$277,100.00",
+        "precio": "$277.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/1qcDZuK6ldB1Z4PfuBhoj2qNVrc9wxZIK=w300",
         "etiqueta": ""
       },
@@ -15511,7 +15919,7 @@
         "codigo": "ND320110",
         "descripcion": "KIT CILINDRO TVS 100 KLS ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$213,900.00",
+        "precio": "$213.900,00",
         "imagen": "https://lh3.googleusercontent.com/d/1-sxVP4-uWU2W7U0eJoxsp-BpioAsxp2v=w300",
         "etiqueta": ""
       },
@@ -15519,7 +15927,7 @@
         "codigo": "N9323050",
         "descripcion": "KIT DE ARRASTRE APACHE RTR180 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$105,800.00",
+        "precio": "$105.800,00",
         "imagen": "https://lh3.googleusercontent.com/d/1LIhocfPk5Fin0O_bZaQVsortCH6p_k4p=w300",
         "etiqueta": ""
       },
@@ -15527,7 +15935,7 @@
         "codigo": "N9326260",
         "descripcion": "KIT DE ARRASTRE APACHE 160 4V ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$134,500.00",
+        "precio": "$134.500,00",
         "imagen": "https://lh3.googleusercontent.com/d/18mdTwb-mRWl3z-kyUoaB6CQx7WHJNEoy=w300",
         "etiqueta": ""
       },
@@ -15535,7 +15943,7 @@
         "codigo": "N9325260",
         "descripcion": "KIT DE ARRASTRE RTR200 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$171,700.00",
+        "precio": "$171.700,00",
         "imagen": "https://lh3.googleusercontent.com/d/1RcOEkGSDKrARuareewfK5NbP7ee9KzI7=w300",
         "etiqueta": ""
       },
@@ -15543,7 +15951,7 @@
         "codigo": "N8323690",
         "descripcion": "KIT DE ARRASTRE TVS SPORT 100 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$55,100.00",
+        "precio": "$55.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/1QBSHuqJcT0Yv7_ff1XcNjOcq5if_Hzit=w300",
         "etiqueta": ""
       },
@@ -15551,7 +15959,7 @@
         "codigo": "M7321890",
         "descripcion": "KIT DISCOS CLUTCH RTR180/RTR160 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$65,900.00",
+        "precio": "$65.900,00",
         "imagen": "https://lh3.googleusercontent.com/d/1OfgmTPVn35iPdu5BUJyOApjDvJvTJGJc=w300",
         "etiqueta": ""
       },
@@ -15559,7 +15967,7 @@
         "codigo": "N9325530",
         "descripcion": "KIT DISCOS CLUTCH RTR200 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$106,800.00",
+        "precio": "$106.800,00",
         "imagen": "https://lh3.googleusercontent.com/d/1nCHxV8W1IPg_3BDyjQ_ISJtQVdx9T5n7=w300",
         "etiqueta": ""
       },
@@ -15567,7 +15975,7 @@
         "codigo": "N5322240",
         "descripcion": "KIT DISCOS CLUTCH TVS 100 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$38,000.00",
+        "precio": "$38.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1dgmK912XDQbFUmpJTvRPS9EvHou6m49_=w300",
         "etiqueta": ""
       },
@@ -15575,7 +15983,7 @@
         "codigo": "N9322020",
         "descripcion": "MANIGUETA DERECHA RTR 160-180-200 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$23,700.00",
+        "precio": "$23.700,00",
         "imagen": "https://lh3.googleusercontent.com/d/1jYkCfJ90LFN8IljxK82dzUcTHqSqE3G5=w300",
         "etiqueta": ""
       },
@@ -15583,7 +15991,7 @@
         "codigo": "N9111300",
         "descripcion": "PASTILLAS DE FRENO DELANTERO RTR200/RTR180/RTR160 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$25,800.00",
+        "precio": "$25.800,00",
         "imagen": "https://lh3.googleusercontent.com/d/1I44i89KKyx7TXMAP6gK3wQNBTls45acb=w300",
         "etiqueta": ""
       },
@@ -15591,7 +15999,7 @@
         "codigo": "NR110920",
         "descripcion": "PASTILLAS DE FRENO TRASERAS TVS NR110920 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$25,800.00",
+        "precio": "$25.800,00",
         "imagen": "https://lh3.googleusercontent.com/d/1GjW8S9LEGyKnFWh5muazBQp73fEVo38N=w300",
         "etiqueta": ""
       },
@@ -15599,7 +16007,7 @@
         "codigo": "N8080990",
         "descripcion": "PEDAL DE CAMBIO TVS 100 SPORT ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$17,700.00",
+        "precio": "$17.700,00",
         "imagen": "https://lh3.googleusercontent.com/d/1QDLJUNClfoKTL77fDFk3GacslaLD12G7=w300",
         "etiqueta": ""
       },
@@ -15607,7 +16015,7 @@
         "codigo": "N9112010",
         "descripcion": "PEDAL DE FRENO RTR 160-180-200 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$47,100.00",
+        "precio": "$47.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/15Rr6LnUvwSehDVqyRiTLKlVydQbQbM8D=w300",
         "etiqueta": ""
       },
@@ -15615,7 +16023,7 @@
         "codigo": "R1110930",
         "descripcion": "PIÑON VELOCIMETRO TVS 100 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$3,100.00",
+        "precio": "$3.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/1cOlotNIkFEYuRf0Sj94l4_tudreI4aZm=w300",
         "etiqueta": ""
       },
@@ -15623,7 +16031,7 @@
         "codigo": "M7070060",
         "descripcion": "PORTA DISCOS CLUTCH RTR180/RTR160 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$27,800.00",
+        "precio": "$27.800,00",
         "imagen": "https://lh3.googleusercontent.com/d/1VdzdGBc2GWmbxkWl24A1KR_dc57SPWUZ=w300",
         "etiqueta": ""
       },
@@ -15631,7 +16039,7 @@
         "codigo": "N2070200",
         "descripcion": "PORTA RESORTES RTR180/RTR160 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$13,900.00",
+        "precio": "$13.900,00",
         "imagen": "https://lh3.googleusercontent.com/d/1U7tm6ky8VcCkjf95ezqgBxhqrkkNpQkN=w300",
         "etiqueta": ""
       },
@@ -15639,7 +16047,7 @@
         "codigo": "N9162470",
         "descripcion": "RELAY ARRANQUE APACHE RTR 160 4V-200 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$33,800.00",
+        "precio": "$33.800,00",
         "imagen": "https://lh3.googleusercontent.com/d/1zb-e9jiutAHYNowr-27FV4GnscBgWO5M=w300",
         "etiqueta": ""
       },
@@ -15647,7 +16055,7 @@
         "codigo": "N9161840",
         "descripcion": "RELAY ARRANQUE RTR 160-180 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$25,400.00",
+        "precio": "$25.400,00",
         "imagen": "https://lh3.googleusercontent.com/d/1MTkbkGEH9t-pa2QGUboW1MxbF6qDsLQZ=w300",
         "etiqueta": ""
       },
@@ -15655,7 +16063,7 @@
         "codigo": "N9127800",
         "descripcion": "REPOSAPIÉ TRASERO DERECHO RTR 160-180-200 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$12,900.00",
+        "precio": "$12.900,00",
         "imagen": "https://lh3.googleusercontent.com/d/1QgC2VyEGWIOdeh_qvow6Xc1Zn6y_vRsU=w300",
         "etiqueta": ""
       },
@@ -15663,7 +16071,7 @@
         "codigo": "N9127790",
         "descripcion": "REPOSAPIÉ TRASERO IZQUIERDO RTR 160-180-200 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$12,900.00",
+        "precio": "$12.900,00",
         "imagen": "https://lh3.googleusercontent.com/d/1n46iThyO-YgWbcNAD3J7J0BlZrH_r3zE=w300",
         "etiqueta": ""
       },
@@ -15671,7 +16079,7 @@
         "codigo": "N9101820",
         "descripcion": "RETENEDOR DE BARRAS APACHE 160 4V ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$12,900.00",
+        "precio": "$12.900,00",
         "imagen": "https://lh3.googleusercontent.com/d/1CnLXUWc-sYC6W-smYAuJjzAczgd8_iYj=w300",
         "etiqueta": ""
       },
@@ -15679,7 +16087,7 @@
         "codigo": "NR320110",
         "descripcion": "RETENEDORES BARRAS RTR 200 4V ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$12,200.00",
+        "precio": "$12.200,00",
         "imagen": "https://lh3.googleusercontent.com/d/1tkAvlD7L-DM0icutdB4tMVSRBheCOc_-=w300",
         "etiqueta": ""
       },
@@ -15687,7 +16095,7 @@
         "codigo": "M1010620",
         "descripcion": "SELLOS DE VALVULAS SPORT 100 RTR180/RTR160 (PAR) ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$6,800.00",
+        "precio": "$6.800,00",
         "imagen": "https://lh3.googleusercontent.com/d/18Hj9aSGclD_byHja6N9toJIJBcYDl_J2=w300",
         "etiqueta": ""
       },
@@ -15695,7 +16103,7 @@
         "codigo": "N9111800",
         "descripcion": "SENSOR VELOCIMETRO RTR 160-180 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$46,700.00",
+        "precio": "$46.700,00",
         "imagen": "https://lh3.googleusercontent.com/d/1rEmTQaqeUPnmybhzvJfNHRKq2LKM22Ur=w300",
         "etiqueta": ""
       },
@@ -15703,7 +16111,7 @@
         "codigo": "M7321900",
         "descripcion": "SEPARADORES DE DISCOS DE CLUTCH RTR180/RTR160 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$16,700.00",
+        "precio": "$16.700,00",
         "imagen": "https://lh3.googleusercontent.com/d/1SDlj-BT7Gyi0w7nJf3HP161F-xoMfATa=w300",
         "etiqueta": ""
       },
@@ -15711,7 +16119,7 @@
         "codigo": "M70809607D",
         "descripcion": "TAPA FILTRO DE ACEITE RTR 160-180-200 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$10,200.00",
+        "precio": "$10.200,00",
         "imagen": "https://lh3.googleusercontent.com/d/1wKUCqNyoMv6wsEeLTslFhBDUmG-DPXib=w300",
         "etiqueta": ""
       },
@@ -15719,7 +16127,7 @@
         "codigo": "M7010910",
         "descripcion": "TAPÓN CULATA RTR 160-180 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$5,900.00",
+        "precio": "$5.900,00",
         "imagen": "https://lh3.googleusercontent.com/d/1jhf7rj_w5HhllK00yOjwkrb_iqk7ULt-=w300",
         "etiqueta": ""
       },
@@ -15727,7 +16135,7 @@
         "codigo": "N3011370",
         "descripcion": "TENSOR CADENILLA TVS 100 ELS ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$16,300.00",
+        "precio": "$16.300,00",
         "imagen": "https://lh3.googleusercontent.com/d/12ZAf1ewMXhz0JEOs63qZQkJzMtVn-MvX=w300",
         "etiqueta": ""
       },
@@ -15735,7 +16143,7 @@
         "codigo": "N8010690",
         "descripcion": "TENSOR DE CADENILLA TVS 100 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$12,600.00",
+        "precio": "$12.600,00",
         "imagen": "https://lh3.googleusercontent.com/d/1nwaZzvQ10cb63gFdtQlNaGYJALoiw33o=w300",
         "etiqueta": ""
       },
@@ -15743,7 +16151,7 @@
         "codigo": "M7010270",
         "descripcion": "VALVULA ADMISION RTR180/RTR160 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$16,300.00",
+        "precio": "$16.300,00",
         "imagen": "https://lh3.googleusercontent.com/d/1P3PKfOQFZNEorARnwHHd2zcn2PWavrJd=w300",
         "etiqueta": ""
       },
@@ -15751,7 +16159,7 @@
         "codigo": "N3011140",
         "descripcion": "VALVULA ADMISION TVS 100 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$9,500.00",
+        "precio": "$9.500,00",
         "imagen": "https://lh3.googleusercontent.com/d/1Enz2DClJjOarOy-sPCxPPnZko8JPyW72=w300",
         "etiqueta": ""
       },
@@ -15759,7 +16167,7 @@
         "codigo": "N2010620",
         "descripcion": "VALVULA ESCAPE TVS 100 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$15,600.00",
+        "precio": "$15.600,00",
         "imagen": "https://lh3.googleusercontent.com/d/1RlhUTT8o3_cdbBiAvUTSUNkMde-IFaB_=w300",
         "etiqueta": ""
       },
@@ -15767,7 +16175,7 @@
         "codigo": "N9325820",
         "descripcion": "VALVULAS RTR 160 4V ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$176,400.00",
+        "precio": "$176.400,00",
         "imagen": "https://lh3.googleusercontent.com/d/1IP6uZxuaMLGMt3uEmtd_15bfI7-5xOq3=w300",
         "etiqueta": ""
       },
@@ -15775,7 +16183,7 @@
         "codigo": "M7322010",
         "descripcion": "VALVULAS RTR 160/180 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$78,100.00",
+        "precio": "$78.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/1RVYL9sTZIZk0bVkJjIOljWzYtWJaDq4Y=w300",
         "etiqueta": ""
       },
@@ -15783,7 +16191,7 @@
         "codigo": "N52204104D",
         "descripcion": "VISOR CARENAJE TVS 100 ORIGINAL TVS",
         "marca": "Tvs",
-        "precio": "$39,300.00",
+        "precio": "$39.300,00",
         "imagen": "https://lh3.googleusercontent.com/d/1NunJe8jNlHWVjwlaYetQNaKnDZY15KS1=w300",
         "etiqueta": ""
       }
@@ -15793,7 +16201,7 @@
         "codigo": "14100-KSP-911",
         "descripcion": "ARBOL DE LEVAS CBF150 HONDA",
         "marca": "Honda",
-        "precio": "$74,900.00",
+        "precio": "$74.900,00",
         "imagen": "https://lh3.googleusercontent.com/d/1ox03k1PF0iBVwi_7xlzWfcBL9pEV1UJk=w300",
         "etiqueta": ""
       },
@@ -15801,7 +16209,7 @@
         "codigo": "06430-KRP-980",
         "descripcion": "BANDAS CB110 HONDA",
         "marca": "Honda",
-        "precio": "$20,000.00",
+        "precio": "$20.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1MsLK0bYgyfSiQmIqrl3FknC3P4JAsWqu=w300",
         "etiqueta": ""
       },
@@ -15809,7 +16217,7 @@
         "codigo": "15100-KTE-910",
         "descripcion": "BOMBA DE ACEITE CBF125/CBF150/CB150 INVICTA HONDA",
         "marca": "Honda",
-        "precio": "$14,600.00",
+        "precio": "$14.600,00",
         "imagen": "https://lh3.googleusercontent.com/d/1IQIP5QGIzFk9JEVAzRYcLcqN9iuMVHuq=w300",
         "etiqueta": ""
       },
@@ -15817,7 +16225,7 @@
         "codigo": "17910-KWS-901",
         "descripcion": "CABLE ACELERADOR CB110 HONDA",
         "marca": "Honda",
-        "precio": "$19,800.00",
+        "precio": "$19.800,00",
         "imagen": "https://lh3.googleusercontent.com/d/1yBRI9HY-JPzSj4J8U_SGwQxHUIGvYl4r=w300",
         "etiqueta": ""
       },
@@ -15825,7 +16233,7 @@
         "codigo": "22870-KWS-900",
         "descripcion": "CABLE CLUTCH CB110 HONDA",
         "marca": "Honda",
-        "precio": "$11,700.00",
+        "precio": "$11.700,00",
         "imagen": "https://lh3.googleusercontent.com/d/1ZYAtB0dqapNVPwGgoQuqnZOsZ7dX7Z20=w300",
         "etiqueta": ""
       },
@@ -15833,7 +16241,7 @@
         "codigo": "22870-KSP-901",
         "descripcion": "CABLE CLUTCH CBF150 HONDA",
         "marca": "Honda",
-        "precio": "$14,100.00",
+        "precio": "$14.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/168m47nqEQhWbzyJrUQDobcW1Z-jt18O1=w300",
         "etiqueta": ""
       },
@@ -15841,7 +16249,7 @@
         "codigo": "45450-KWS-901",
         "descripcion": "CABLE FRENO CB110 HONDA",
         "marca": "Honda",
-        "precio": "$11,700.00",
+        "precio": "$11.700,00",
         "imagen": "https://lh3.googleusercontent.com/d/1QReioZtoLeTB8I3upXEF34EpiUyi-a0c=w300",
         "etiqueta": ""
       },
@@ -15849,7 +16257,7 @@
         "codigo": "14401-KWS-901",
         "descripcion": "CADENILLA CB110 HONDA",
         "marca": "Honda",
-        "precio": "$9,300.00",
+        "precio": "$9.300,00",
         "imagen": "https://lh3.googleusercontent.com/d/1sAllo-yzZ7a-m_NeUtnqvjxm_YP1W_cf=w300",
         "etiqueta": ""
       },
@@ -15857,7 +16265,7 @@
         "codigo": "14401-KSP-860",
         "descripcion": "CADENILLA CBF150/CB150 INVICTA HONDA",
         "marca": "Honda",
-        "precio": "$29,400.00",
+        "precio": "$29.400,00",
         "imagen": "https://lh3.googleusercontent.com/d/1jx3IIiAJqZr38fHgRF3T_aTBa7AUaSZL=w300",
         "etiqueta": ""
       },
@@ -15865,7 +16273,7 @@
         "codigo": "05030-KSP-861",
         "descripcion": "CUNAS DIRECCION CB150 INVICTA/CBF150/ECO DELUXE/SPLENDOR HONDA",
         "marca": "Honda",
-        "precio": "$26,300.00",
+        "precio": "$26.300,00",
         "imagen": "https://lh3.googleusercontent.com/d/1BhQ_yJnnwa0GiKdUOHSOHKA4bhBmpOuL=w300",
         "etiqueta": ""
       },
@@ -15873,23 +16281,15 @@
         "codigo": "12191-KWS-901",
         "descripcion": "EMPAQUE CILINDRO CB110 HONDA",
         "marca": "Honda",
-        "precio": "$2,100.00",
+        "precio": "$2.100,00",
         "imagen": "https://lh3.googleusercontent.com/d/1NpjIM32RaqKNTKV87QvIXJdv4Y38djQJ=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "12191-KSP-910",
-        "descripcion": "EMPAQUE CILINDRO CBF150 (PAQ X 10 UND) HONDA",
-        "marca": "Honda",
-        "precio": "$8,000.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1-k66pbi5t4jq4IRSIubTAggK3NsfBxIw=w300",
         "etiqueta": ""
       },
       {
         "codigo": "12251-KWS-901",
         "descripcion": "EMPAQUE CULATA CB110 HONDA",
         "marca": "Honda",
-        "precio": "$5,200.00",
+        "precio": "$5.200,00",
         "imagen": "https://lh3.googleusercontent.com/d/1AT1FWRdBiz5Xn1LTMtiT6rb8WNK5jkGE=w300",
         "etiqueta": ""
       },
@@ -15897,23 +16297,15 @@
         "codigo": "12251-KSP-910",
         "descripcion": "EMPAQUE CULATA CB150 INVICTA/CBF150 (PAQ X 10 UND) HONDA",
         "marca": "Honda",
-        "precio": "$90,000.00",
+        "precio": "$90.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1wOnZ6o92mn7kzAoFNfF15MvcVYs2GIIa=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "12391-KRM-840",
-        "descripcion": "EMPAQUE CULATIN CBF125/CBF150/CB150 INVICTA(PAQ X 10 UND ) HONDA",
-        "marca": "Honda",
-        "precio": "$46,000.00",
-        "imagen": "https://lh3.googleusercontent.com/d/14xZhiI3FoU323k-qZJxJYopc0zSG1jkv=w300",
         "etiqueta": ""
       },
       {
         "codigo": "11394-KWS-901",
         "descripcion": "EMPAQUE TAPA CLUTCH CB110 HONDA",
         "marca": "Honda",
-        "precio": "$10,400.00",
+        "precio": "$10.400,00",
         "imagen": "https://lh3.googleusercontent.com/d/1f-DbS8nZR9UmFOZ6sDGHREpHQFUPWxrv=w300",
         "etiqueta": ""
       },
@@ -15921,7 +16313,7 @@
         "codigo": "17211-KSP-900",
         "descripcion": "FILTRO DE AIRE CBF150 HONDA",
         "marca": "Honda",
-        "precio": "$12,900.00",
+        "precio": "$12.900,00",
         "imagen": "https://lh3.googleusercontent.com/d/1pCksSWj2ATkarhwsqtalCoDKWM45KaKV=w300",
         "etiqueta": ""
       },
@@ -15929,7 +16321,7 @@
         "codigo": "01210-KSP-B00",
         "descripcion": "KIT CILINDRO CBF150/CB150 INVICTA HONDA",
         "marca": "Honda",
-        "precio": "$245,800.00",
+        "precio": "$245.800,00",
         "imagen": "https://lh3.googleusercontent.com/d/1nyXUdlv3c5LpdsoJYI71De4-zvJ10CUp=w300",
         "etiqueta": ""
       },
@@ -15937,7 +16329,7 @@
         "codigo": "06455-KCC-841",
         "descripcion": "PASTILLAS FRENO DELANTERA CBF150/CBF125/CB110DLX/INVICTA COBRA/SPL HONDA",
         "marca": "Kcc",
-        "precio": "$20,800.00",
+        "precio": "$20.800,00",
         "imagen": "https://lh3.googleusercontent.com/d/1P9tv5zsym2q_B1AGYQO2uId8Flg-m79g=w300",
         "etiqueta": ""
       },
@@ -15945,7 +16337,7 @@
         "codigo": "06455-KPP-N02",
         "descripcion": "PASTILLAS FRENO DELANTERO CB150 INVICTA/CB160 HONDA",
         "marca": "Honda",
-        "precio": "$31,500.00",
+        "precio": "$31.500,00",
         "imagen": "https://lh3.googleusercontent.com/d/1RqoJnKB1EH7UB4u_iOXFvvVjIotovWRz=w300",
         "etiqueta": ""
       },
@@ -15953,7 +16345,7 @@
         "codigo": "06435-KSP-B02",
         "descripcion": "PASTILLAS FRENO TRASERO CB150 INVICTA/CB190/CB160 DLX/XRE190 HONDA",
         "marca": "Honda",
-        "precio": "$51,600.00",
+        "precio": "$51.600,00",
         "imagen": "https://lh3.googleusercontent.com/d/1In3y912-eIgaLBunQ8yuRtStbKItO7wO=w300",
         "etiqueta": ""
       },
@@ -15961,7 +16353,7 @@
         "codigo": "22120-KRM-840",
         "descripcion": "PORTA DISCOS CLUTCH CBF150/CB150 INVICTA HONDA",
         "marca": "Honda",
-        "precio": "$25,200.00",
+        "precio": "$25.200,00",
         "imagen": "https://lh3.googleusercontent.com/d/1XNVB1NLkZCa1kpavtGHTgQwyU9fslCyI=w300",
         "etiqueta": ""
       },
@@ -15969,7 +16361,7 @@
         "codigo": "22355-KRM-840",
         "descripcion": "PORTA RESORTES CLUTCH CBF150/CB150 INVICTA HONDA",
         "marca": "Honda",
-        "precio": "$13,400.00",
+        "precio": "$13.400,00",
         "imagen": "https://lh3.googleusercontent.com/d/1hzE28z_iBfMCF1ajQWBedvX843M5D6Us=w300",
         "etiqueta": ""
       },
@@ -15977,7 +16369,7 @@
         "codigo": "12209-GB4-682",
         "descripcion": "SELLOS DE VALVULAS ECO 100 (PAQ X 10 UND) HONDA",
         "marca": "Honda",
-        "precio": "$24,500.00",
+        "precio": "$24.500,00",
         "imagen": "https://lh3.googleusercontent.com/d/1zRmKAJSPR3BPgvGHUO9UnbO6YDN97VTP=w300",
         "etiqueta": ""
       },
@@ -15985,7 +16377,7 @@
         "codigo": "14520-KWF-940",
         "descripcion": "TENSOR CADENILLA CBF125/CBF150/CB150 INVICTA HONDA",
         "marca": "Honda",
-        "precio": "$18,600.00",
+        "precio": "$18.600,00",
         "imagen": "https://lh3.googleusercontent.com/d/1qBvyP2aNC5R_E42NA1SF0bJoc2B02-0g=w300",
         "etiqueta": ""
       },
@@ -15993,7 +16385,7 @@
         "codigo": "01471-KSP-900",
         "descripcion": "VALVULAS CBF 150 HONDA",
         "marca": "Honda",
-        "precio": "$32,000.00",
+        "precio": "$32.000,00",
         "imagen": "https://lh3.googleusercontent.com/d/1VVOnuuY6JJQ8RSfDztZQcofQa_1YiCzA=w300",
         "etiqueta": ""
       }
