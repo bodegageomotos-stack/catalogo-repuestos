@@ -541,7 +541,7 @@
             dotsContainer.innerHTML = dHtml;
             document.getElementById('contenedor-carrusel').classList.remove('hidden');
             if (!intervaloAutoSlide) {
-                intervaloAutoSlide = setInterval(() => { moverSlide(1); }, 4000);
+                intervaloAutoSlide = setInterval(() => { moverSlide(1); }, 10000);
             }
         }
         function moverSlide(d) { slideActual = (slideActual + d + totalSlides) % totalSlides; actCarrusel(); }
