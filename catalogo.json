@@ -1309,7 +1309,7 @@
         "codigo": "PTR1327-G",
         "descripcion": "BARRAS SZR150/SZR160 DELANTERAS NORTH PANTHR",
         "marca": "North Panthr",
-        "precio": "$28,500.00",
+        "precio": "$285,000.00",
         "imagen": "",
         "etiqueta": ""
       },
@@ -1354,6 +1354,14 @@
         "etiqueta": ""
       },
       {
+        "codigo": "Rep055",
+        "descripcion": "BATERIA GEL PANTHER 12N9-BS PULSAR 180",
+        "marca": "Panther",
+        "precio": "$58,000.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1a_HVS_4w21Ena13LeD4AL0xfwCtscAKs=w300",
+        "etiqueta": ""
+      },
+      {
         "codigo": "REP1173",
         "descripcion": "BATERIA GEL PANTHER BTZ6S-BS N-MAX V2 CONNECTED 155",
         "marca": "Panther",
@@ -1362,11 +1370,67 @@
         "etiqueta": ""
       },
       {
+        "codigo": "Rep058",
+        "descripcion": "BATERIA GEL PANTHER YT7B-4BS BWS 4T",
+        "marca": "Panther",
+        "precio": "$60,000.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1jwpqCk8EhhQ-lIMexN9MQBCtpbpfsX1v=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "Rep060",
+        "descripcion": "BATERIA GEL PANTHER YTX4-BS ECO KMX",
+        "marca": "Panther",
+        "precio": "$43,000.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1RfK-KZrQvcG6wfizohCKO5jk9sAnQHGS=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "Rep051",
+        "descripcion": "BATERIA GEL PANTHER YTX5A-BS BWS 100- XR BROSS",
+        "marca": "Panther",
+        "precio": "$46,000.00",
+        "imagen": "https://lh3.googleusercontent.com/d/15uBYr0WCXdmXHsVJRf8BMJoryC8eRQ45=w300",
+        "etiqueta": ""
+      },
+      {
         "codigo": "Rep061",
         "descripcion": "BATERIA GEL PANTHER YTX7A-BS AGILITY",
         "marca": "Panther",
         "precio": "$59,000.00",
         "imagen": "https://lh3.googleusercontent.com/d/1f_SmjRd6tOPCyAu7DI2TLuTCjEdrCR8G=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "Rep052",
+        "descripcion": "BATERIA GEL PANTHER YTX7L-BS TTR 150-180",
+        "marca": "Panther",
+        "precio": "$57,000.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1AQ8U_ope_FeOEA9LQ8wFMIY322e_ZEM4=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "Rep062",
+        "descripcion": "BATERIA GEL PANTHER YTX9A-BS PULSAR 200NS DR 650",
+        "marca": "Panther",
+        "precio": "$63,000.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1zyvKj0KgdOkYD5rLOSPZZZ3tu5CBM-NA=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "REP1162",
+        "descripcion": "BATERIA GEL PANTHER YTZ5S BEST 125-YCZ110-CB110-CRIPTON 115 FI",
+        "marca": "Panther",
+        "precio": "$43,000.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1Yi6CGfmMiyEZBWUMX_-zuPryfAvqi6AZ=w300",
+        "etiqueta": ""
+      },
+      {
+        "codigo": "Rep908",
+        "descripcion": "BATERIA GEL PANTHER YTZ6V-BS NMAX",
+        "marca": "Panther",
+        "precio": "$62,000.00",
+        "imagen": "https://lh3.googleusercontent.com/d/1zXLjcprN2ovsDHtUSvwcFYHfHzEGpkee=w300",
         "etiqueta": ""
       },
       {
