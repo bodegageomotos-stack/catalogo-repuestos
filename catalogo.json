@@ -39,7 +39,7 @@
         "marca": "Thunder",
         "precio": "$82,800.00",
         "imagen": "https://lh3.googleusercontent.com/d/1RWwf8iu6k5pF-vY0CWdfOeSfhSzDn2OT=w300",
-        "etiqueta": ""
+        "etiqueta": "PINTA"
       },
       {
         "codigo": "LUB07",
@@ -3130,14 +3130,6 @@
         "etiqueta": ""
       },
       {
-        "codigo": "REP1082",
-        "descripcion": "CARBURADOR AKT 110 KCC",
-        "marca": "Kcc",
-        "precio": "$43,700.00",
-        "imagen": "https://lh3.googleusercontent.com/d/19MdTfl7xL5ZEXtbrRibuzGvUWkmPGjSN=w300",
-        "etiqueta": ""
-      },
-      {
         "codigo": "PTR852-O",
         "descripcion": "CARBURADOR AKT 110 NORTH PANTHR",
         "marca": "North Panthr",
@@ -3511,14 +3503,6 @@
         "marca": "North Panthr",
         "precio": "$130,000.00",
         "imagen": "https://lh3.googleusercontent.com/d/1_pSnp8bszwW8mX-lAWuWbkiftg1ieyhe=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "Rep534",
-        "descripcion": "CINTA AMARILLA PEQUEÑA",
-        "marca": "Otros",
-        "precio": "$1,400.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1sA06_6BfpVXJnEGV418FDG0Wz9p8l1bh=w300",
         "etiqueta": ""
       },
       {
