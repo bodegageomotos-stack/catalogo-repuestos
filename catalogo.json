@@ -4077,7 +4077,7 @@
         "codigo": "PTR1320-G",
         "descripcion": "DIRECCIONAL FZ 16/FZ 2.0 /SZR160 NORTH PANTHR",
         "marca": "North Panthr",
-        "precio": "$1,000.00",
+        "precio": "$5,200.00",
         "imagen": "",
         "etiqueta": ""
       },
@@ -8435,7 +8435,7 @@
       },
       {
         "codigo": "PTR1444-G",
-        "descripcion": "MICRO SWITCH FRENO CRYPTON T115/CRYPTON FI NORTH PANTHR",
+        "descripcion": "TROMPO STOP CRYPTON T115/CRYPTON FI TRAS (PAQ X 5 UND) NORTH PANTHR",
         "marca": "North Panthr",
         "precio": "$4,000.00",
         "imagen": "",
@@ -8831,14 +8831,6 @@
         "marca": "Panther",
         "precio": "$9,500.00",
         "imagen": "https://lh3.googleusercontent.com/d/1O3KwAG97cNj8pJhg0u_Dn39F8WcecuIT=w300",
-        "etiqueta": ""
-      },
-      {
-        "codigo": "Rep440",
-        "descripcion": "NEUMATICO PANTHER 275-300-17",
-        "marca": "Panther",
-        "precio": "$9,000.00",
-        "imagen": "https://lh3.googleusercontent.com/d/1au0f23YLPx-iv9qcthzPcrtO4Pu1ME4m=w300",
         "etiqueta": ""
       },
       {
